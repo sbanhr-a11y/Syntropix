@@ -1,0 +1,32 @@
+{
+  "stage": "MEI_V17_1_BROWSER_LOOPBACK_CORRECTION",
+  "operatorReceipt": {
+    "attempts": 4,
+    "frontend": "27124cf0b7351d52c0483d7b66b6f701873ecf71",
+    "backend": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+    "failedStage": "V17_ACTUAL_BROWSER_ACCEPTANCE",
+    "error": "BROWSER_LOOPBACK_NAVIGATION net::ERR_NAME_NOT_RESOLVED",
+    "exactSourceAndSyntax": true,
+    "isolatedServicesAndTwoAuthIdentities": true,
+    "cleanup": true,
+    "otherContainerIdsUnchanged": true,
+    "productionModified": false,
+    "result": "HOLD"
+  },
+  "diagnosis": "Inspected actual V17 bundled harness: restrictive --host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost omitted 127.0.0.1, the actual fixture host. Concrete configuration defect consistent with observed error; Mac correction not yet demonstrated.",
+  "correction": {
+    "runner": "MEI_V17_1_Browser_Loopback_Runtime.py",
+    "sha256": "7ae348bacefe4e9862efab80deca347978afc495a6d35c819c999cb67e110ae7",
+    "archive": "MEI_V17_1_Browser_Loopback_Runtime.zip",
+    "archiveSha256": "780e28e31038c081b52ecbfe2bdbb684278d3d1df942482e89baa923688f275b",
+    "changes": [
+      "Explicit 127.0.0.1 exclusion while retaining restrictive hostname mapping",
+      "Early Python and actual Chrome seed navigation probes before Docker network creation and Git fetch",
+      "Preserve all original browser acceptance assertions and application pins"
+    ],
+    "localVerification": "Python inner and wrapper compile, node --check, executed bundled PDF extraction fixture, ZIP testzip and byte equality PASS",
+    "actualMacChrome": "NOT_EXECUTED",
+    "applicationSourceChanged": false
+  },
+  "remaining": "V17.1 operator browser probe and integrated acceptance; no production deployment."
+}
