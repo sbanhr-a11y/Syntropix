@@ -1,0 +1,157 @@
+{
+  "stage": "STEP5_LEADERSHIP_CONTENT_COVERAGE",
+  "status": "PASS_SCOPED_CONTENT_MAP",
+  "canonicalBlob": "013924e255ce9afafbf6e2cfb879caa606cf99a2",
+  "method": "Conceptual item-to-dimension mapping against frozen canonical IDs; all 50 mapped once; no empirical factor or external validity claim.",
+  "dimensions": [
+    {
+      "code": "SPRI",
+      "ids": [
+        2,
+        3,
+        10,
+        12,
+        15
+      ],
+      "reportLabel": "Strategic prioritization",
+      "pillar": "Strategy",
+      "measures": "Reported prioritization and boundary-setting",
+      "notMeasures": "Objective strategic judgment, business results"
+    },
+    {
+      "code": "EXAC",
+      "ids": [
+        22,
+        23,
+        26,
+        28,
+        34
+      ],
+      "reportLabel": "Execution accountability",
+      "pillar": "Performance",
+      "measures": "Reported commitment tracking and follow-through",
+      "notMeasures": "Delivery performance or delegation effectiveness"
+    },
+    {
+      "code": "PDCO",
+      "ids": [
+        42,
+        44,
+        48,
+        50,
+        60
+      ],
+      "reportLabel": "People development & coaching",
+      "pillar": "People",
+      "measures": "Reported development support and awareness",
+      "notMeasures": "Follower growth or coaching effectiveness"
+    },
+    {
+      "code": "TPSC",
+      "ids": [
+        62,
+        64,
+        68,
+        74,
+        80
+      ],
+      "reportLabel": "Team voice and interpersonal safety practices (report qualifier)",
+      "pillar": "People",
+      "measures": "Reported responses to mistakes and dissent; perceived team voice",
+      "notMeasures": "Actual psychological safety or absence of retaliation"
+    },
+    {
+      "code": "CFNA",
+      "ids": [
+        82,
+        84,
+        86,
+        90,
+        98
+      ],
+      "reportLabel": "Conflict & feedback navigation",
+      "pillar": "People",
+      "measures": "Reported feedback and conflict practices",
+      "notMeasures": "Observed conversation skill or actual resolution"
+    },
+    {
+      "code": "VABI",
+      "ids": [
+        102,
+        104,
+        106,
+        110,
+        118
+      ],
+      "reportLabel": "Strategic direction and alignment practices (report qualifier)",
+      "pillar": "Strategy",
+      "measures": "Reported translation of strategy and perceived alignment",
+      "notMeasures": "Actual buy-in or transformational leadership effectiveness"
+    },
+    {
+      "code": "INSP",
+      "ids": [
+        122,
+        124,
+        128,
+        130,
+        138
+      ],
+      "reportLabel": "Innovation sponsorship",
+      "pillar": "Organization",
+      "measures": "Reported sponsorship and decision philosophy",
+      "notMeasures": "Innovation output or risk judgment"
+    },
+    {
+      "code": "SNBU",
+      "ids": [
+        142,
+        144,
+        146,
+        150,
+        156
+      ],
+      "reportLabel": "Stakeholder network building",
+      "pillar": "Organization",
+      "measures": "Reported cross-boundary relationships and comfort",
+      "notMeasures": "Actual network quality, brokerage or influence"
+    },
+    {
+      "code": "ORUI",
+      "ids": [
+        162,
+        164,
+        168,
+        172,
+        176
+      ],
+      "reportLabel": "Representation and upward communication practices",
+      "pillar": "Organization",
+      "measures": "Reported escalation, framing and representation",
+      "notMeasures": "Actual stakeholder influence or resource outcomes"
+    },
+    {
+      "code": "CDQL",
+      "ids": [
+        182,
+        184,
+        186,
+        188,
+        198
+      ],
+      "reportLabel": "Decision and communication practices under pressure",
+      "pillar": "Performance",
+      "measures": "Reported self-monitoring and decision practices",
+      "notMeasures": "Objective decision quality, stress resilience or neurological traits"
+    }
+  ],
+  "gaps": [
+    "Explicit delegation and empowerment only indirect (44,26); no separate score",
+    "Ethical judgment/integrity, inclusion and fairness not systematically sampled",
+    "Change execution and enterprise strategic judgment not comprehensively sampled",
+    "No observed behaviour, follower data, outcome measures or selection prediction"
+  ],
+  "eligibility": "Current people managers with relevant recent exposure to team and stakeholder situations; first-time managers only if currently exercising these responsibilities. Other participants may encounter non-applicable items; do not imply suitability for aspiring managers with no exposure.",
+  "conclusion": "Leadership-relevant self-reported practices, not leadership effectiveness, potential or comprehensive leadership competency measurement. Four pillars presentation only; no separate pillar scores or validated general factor.",
+  "productionModified": false
+}
