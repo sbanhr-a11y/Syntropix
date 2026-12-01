@@ -14,7 +14,7 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 5. Leadership construct coverage — PASS_SCOPED: 50/50 items mapped to 10 dimensions; limitations and eligibility recorded in evidence/07-leadership-coverage.json commit 22fb6f323413afab00f74d7388c6d22350279b4f.
 6. Freeze approved claims and use restrictions — PASS_SCOPED internal proposed claims policy: evidence/08-claims-register.json commit d6f62cd3bbb624ac49887f3f318e23600d017600; actual claims governance approval and AI classification remain pending at applicable release gates.
 7. Verify scoring implementation — PARTIAL: both scorers tested; schema/entitlement audit complete; unapplied atomic UPI reservation/completion SQL and unmounted service adapter committed; evidence/12-atomic-completion-candidate.json commit 05b0583f7f90f03b79cf7ca06166add593b74e3a. SQL/runtime tests, actual verified identity, payment compatibility, legacy MEI route closure and PDF binding open.
-8. Execute deterministic scoring tests — PASS_SCOPED frontend pure function: 20 assertions including 600 synthetic iterations executed in JS isolate; receipt evidence/09-scoring-receipt.json; repeatable Node test evidence/mei-score-test.cjs saved but not executed under Node. Full G2 remains open.
+8. Execute deterministic scoring tests — PASS_SCOPED frontend pure function and actual backend Node v22.16.0 exact-blob regression 2/2, 600 profiles; evidence/13-runtime-verification.json commit 3af42fbba79df8a71d637906791d6f8001280414. Frontend Node replay and integrated G2 remain open.
 9. Establish runtime/report baseline — OPEN.
 10. Review actual report — OPEN.
 11. Correct interpretation language — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-Step 7 remains partial: review candidate SQL and adapter, run disposable PostgreSQL transaction acceptance (no PostgreSQL/Docker in current container), implement independently verified identity and MEI-only legacy-route closure, bind PDF to stored completion, verify recovery and permitted payment paths. Then integrated step 8 and step 9. No production deployment.
+Step 7 remains partial: run supplied disposable PostgreSQL synthetic runner on existing operator Mac Docker runtime; no Docker/postgres in current environment. Then actual JWT identity, route closure, recovery and PDF binding. Node backend exact regression now executed; do not repeat without change. No production deployment.
