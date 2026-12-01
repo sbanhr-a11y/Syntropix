@@ -7,7 +7,7 @@ In any chat: RECONCILE MEI GTM — read https://github.com/sbanhr-a11y/Syntropix
 ## Baseline
 Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8da77a00c744fc07faa91ad60d; declared source hash fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098. Historical backend evidence pin 9d03590d0409ec05044f03f4445801493d980b08 (not final backend release pin). Evidence: evidence/01-canonical-questionnaire.json (commit 3bbf3634d3fa1698bd897948607b8c9e07bf10c5). Exact 50 unique items, five per dimension, reverse IDs 3,15,23; prior audit erroneously states six; reconcile. Historical AI review 50 rows, desk audit 50 rows; 17 desk revision candidates vs 11 AI revisions, not yet reconciled. No production changes.
 ## 27-step tracker
-1. Inventory and freeze source — PARTIAL: 23 prior source blobs plus 4 additional fingerprints; mounted routes, auth and PDF dependencies identified. Evidence/03-source-inventory-v2.json commit ef7ba61dedd942aa5f6c5e7e14460b524b3423ad (path docs/mei-gtm/evidence/03-source-inventory-v2.json). Live deployment identity blocked; product governance clearance unverified.
+1. Inventory and freeze source — PASS_SCOPED: source dependencies and deployment records pinned; evidence/04-source-inventory-v3.json commit e4e5543f76de96f7b07a560a6e73b4864c439795. Custom-domain served bytes unverified, verify at step 9; governance clearance not recorded, required at step 26.
 2. Extract canonical items — PASS_SCOPED: exact 50/10, JSON evidence above.
 3. Reconcile historical reviews — OPEN, reverse count discrepancy.
 4. Adjudicate 17 candidate revisions — OPEN; no silent edits; preserve cognitive-pretest requirements.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-Close step 1: user confirmation of Render workspace Syntropix required by connector; then read-only active deployment query. Obtain frontend deployment commit/byte-equivalence evidence (public URL fetch unavailable). Retrieve MEI Evidence Passport / Portfolio Gap Register for applicable release governance. Do not repeat source checks. Then step 3 historical item reconciliation. Critical findings from prior evidence remain assigned to their original steps.
+Step 3: reconcile the 50 historical AI review rows and multidisciplinary item decisions against preserved canonical extraction. Step 1 closed for source/deployment-record inventory only; actual runtime equivalence at step 9 and product-specific clearance at step 26 remain mandatory. No repeat of completed inventory.
