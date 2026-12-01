@@ -1,0 +1,27 @@
+{
+  "stage": "STEP7_ENTITLEMENT_SCHEMA_CONTRACT",
+  "status": "PARTIAL",
+  "method": "Read-only information_schema and pg_catalog SELECT, exact pinned source inspection. No participant rows read.",
+  "findings": [
+    "assessment_data UUID PK; numeric global_score; no structured dimension/version or completion authorization columns",
+    "assessment_data, entitlements, purchase_history, org_license_assignments RLS enabled, observed grants service_role only among inspected roles",
+    "purchase_history order_id not unique in observed constraints; entitlement source string not product binding",
+    "corporate check-entitlement returns bearer token based on email alone; claim-license accepts caller email, marks used non-atomically, creates session; cannot rely on resulting session as proof of mailbox ownership",
+    "PayPal verifier uses caller payerEmail preferentially and purchase history insert not authoritative atomic binding; replay/payer verification required",
+    "existing paid token TTL 30 minutes vs runtime 3 hours; must bind at start, not require unused unexpired token at completion after legacy claim",
+    "report submit/PDF currently lack authoritative completion binding"
+  ],
+  "candidate": {
+    "branch": "mei/controlled-gtm-20261203",
+    "commit": "f379bc060e07f459a29ebd8d8bc0c3e18b743c53",
+    "path": "src/modules/reports/meiAuthorization.js",
+    "status": "unmounted, untested policy draft; requires independently verified principal and server-loaded records; checks source/email/product/expiry; supports pre-claim corporate and approved UPI/recovery only; PayPal/bypass excluded pending secure binding; not final launch commercial scope"
+  },
+  "next": [
+    "Define authenticated start with verified mailbox or approved isolated test principal; no trust of legacy claim session alone",
+    "Use atomic server transaction for unique authorization reservation and completion, with explicit version/dimensions; preserve existing assessment_data integrations and no raw answers persistence",
+    "Completion-bound PDF/read and idempotency; isolate testing before activation",
+    "Do not modify shared corporate/PayPal routes without scoped compatibility design; commercial gate remains HOLD"
+  ],
+  "productionModified": false
+}
