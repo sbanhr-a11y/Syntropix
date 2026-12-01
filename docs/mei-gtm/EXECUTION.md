@@ -16,10 +16,10 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 7. Verify scoring implementation — PASS_SCOPED: V14 synthetic SQL 20/20, V16.4 real JWT/HTTP/PDF 58/58, V17 frontend source logic 13/13 and V17.1 browser real JWT/HTTP/PDF 85/85 operator checks PASS. Evidence/24-v17-browser-acceptance.json commit f8cc80167b9cb0c7881cd6cd143c8567339639a0. Exact frontend/backend pinned. Full server/schema bypass review, identity lifecycle and commercial compatibility remain open at Steps 17, 21–24 and G2/G3/G6/G7.
 8. Execute deterministic scoring tests — PASS_SCOPED frontend pure function and actual backend Node v22.16.0 exact-blob regression 2/2, 600 profiles; evidence/13-runtime-verification.json commit 3af42fbba79df8a71d637906791d6f8001280414. Frontend Node replay and integrated G2 remain open.
 9. Establish runtime/report baseline — PASS_SCOPED: actual Chrome questionnaire, lost acknowledgment recovery, stored score parity and downloaded PDF parity accepted under V17.1 synthetic fixture. Actual PDF visual artifact not inspected, hosted/custom-domain and full schema/server parity remain open at Steps 10,16,24–26.
-10. Review actual report — OPEN.
-11. Correct interpretation language — OPEN.
-12. Upgrade report UI/UX — OPEN.
-13. Verify personalized development plan — OPEN.
+10. Review actual report — PARTIAL: baseline source audit completed; actual premium PDF and browser visual inspection pending.
+11. Correct interpretation language — PARTIAL: deterministic premium model and exclusive MEI browser renderer implemented; actual runtime and remaining intake/marketing claims review pending.
+12. Upgrade report UI/UX — PARTIAL: premium PDF and scoped responsive browser styling committed; actual rendering and visual acceptance pending.
+13. Verify personalized development plan — PARTIAL: 600 scoped model profile checks, existing contract, 3 phases/12 activities; actual browser/PDF rendering pending.
 14. Verify AI and fallback — OPEN.
 15. Synthetic profile tests — OPEN.
 16. PDF and mobile tests — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-Steps 7–9 now PASS_SCOPED for isolated implementation/runtime baseline, 9/27 scoped steps (33.3%), all release gates remain OPEN. V17.1 operator 85/85 PASS; evidence/24-v17-browser-acceptance.json. Reuse exact accepted evidence without repetition. Next Step 10 review actual report (baseline source/content and actual rendered sample; do not claim visual review without artifact), then Step 11 interpretation, Step 12 premium UI, Step 13 development plan. Full production-equivalent schema/server, CDN/hosted parity, identity lifecycle, payment and governance remain mandatory release dependencies. No production deployment.
+Steps 7–9 historical PASS_SCOPED at V17.1 pins retained; renderer successor requires targeted integrated regression. V18 report model, PDF, browser and CSS committed; 9 focused source checks and approximate layout sink PASS. Evidence/25-v18-premium-renderer.json commit 1f108cce42be3274028007e7d49187788465299a. Next execute V18 operator ZIP, inspect actual synthetic PDF and viewport screenshots; Steps 10–13 PARTIAL, 9/27 scoped steps, all gates OPEN. No production deployment.
