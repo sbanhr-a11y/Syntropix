@@ -12,7 +12,7 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 3. Reconcile historical reviews — PASS_SCOPED: 50/50 canonical, AI, desk; zero identity mismatches. Corrected disposition mapping receipt evidence/05-historical-review-reconciliation.json commit ed8e2bff0c813dd1b520f77dc2acabd3cce84cc3; {"cognitive_test / RETAIN + TEST":27,"revise / RETAIN + TEST":6,"cognitive_test / REVISE CANDIDATE":12,"revise / REVISE CANDIDATE":5}. Narrative reverse-count error corrected to 3. Initial tally superseded.
 4. Adjudicate 17 candidate revisions — PASS_SCOPED desk decisions: all 23 union flags resolved; 17 research candidates, 6 retain/test, 27 other retain/test; canonical unchanged; evidence/06-item-adjudication.json commit 44e18f22b7f29659b55603d73f95d66642d157ad. Candidate promotion requires qualified review and actual cognitive pretest; canonical release remains governed.
 5. Leadership construct coverage — PASS_SCOPED: 50/50 items mapped to 10 dimensions; limitations and eligibility recorded in evidence/07-leadership-coverage.json commit 22fb6f323413afab00f74d7388c6d22350279b4f.
-6. Freeze approved claims and use restrictions — OPEN (charter policy approved; implementation register pending).
+6. Freeze approved claims and use restrictions — PASS_SCOPED internal proposed claims policy: evidence/08-claims-register.json commit d6f62cd3bbb624ac49887f3f318e23600d017600; actual claims governance approval and AI classification remain pending at applicable release gates.
 7. Verify scoring implementation — OPEN.
 8. Execute deterministic scoring tests — OPEN.
 9. Establish runtime/report baseline — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-Step 6: freeze proposed claims and use restrictions, subject to governance clearance. No new items or pillar scores.
+Step 7: verify actual six-point runtime, validation invocation, backend persistence/report scoring and parity; resolve defect within MEI scope only. Step 8 deterministic tests. No questionnaire edits; G1/G9 governance still open.
