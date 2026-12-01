@@ -7,7 +7,7 @@ In any chat: RECONCILE MEI GTM — read https://github.com/sbanhr-a11y/Syntropix
 ## Baseline
 Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8da77a00c744fc07faa91ad60d; declared source hash fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098. Historical backend evidence pin 9d03590d0409ec05044f03f4445801493d980b08 (not final backend release pin). Evidence: evidence/01-canonical-questionnaire.json (commit 3bbf3634d3fa1698bd897948607b8c9e07bf10c5). Exact 50 unique items, five per dimension, reverse IDs 3,15,23; prior audit erroneously states six; reconcile. Historical AI review 50 rows, desk audit 50 rows; 17 desk revision candidates vs 11 AI revisions, not yet reconciled. No production changes.
 ## 27-step tracker
-1. Inventory and freeze source — PARTIAL: frontend registry exact pin and branch; full runtime/backend dependency inventory pending.
+1. Inventory and freeze source — PARTIAL: 9 frontend and 14 backend blobs pinned in evidence/02-source-inventory-v1.json (commit 28552136939391cef695355a818594298b9ac31e); live deployment identities and remaining dependency closure pending.
 2. Extract canonical items — PASS_SCOPED: exact 50/10, JSON evidence above.
 3. Reconcile historical reviews — OPEN, reverse count discrepancy.
 4. Adjudicate 17 candidate revisions — OPEN; no silent edits; preserve cognitive-pretest requirements.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-Close step 1: pin full MEI runtime, report and scoring dependencies plus backend relevant source; map production version separately read-only. Then reconcile 50 historical rows against extracted canonical items and preserve item decisions. No code changes yet.
+Close step 1: resolve live frontend/backend deployment identities, remaining auth/report dependencies and route mounts. Source evidence already preserved; do not repeat. Critical findings: runtime six-point 7−raw vs validation 6−raw; unsupported percentile display; rating-gated PDF; India UPI manual approval (never autoapprove unverified UTR); Test Lab simulated delivery. Address in their assigned steps, not now. Then reconcile 50 historical rows against extracted canonical items and preserve item decisions. No code changes yet.
