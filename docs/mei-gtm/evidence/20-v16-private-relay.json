@@ -1,0 +1,26 @@
+{
+  "stage": "MEI_V16_4_PRIVATE_RELAY",
+  "operatorV16_3": {
+    "source": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+    "failedStage": "RESOLVE_LOOPBACK_PORTS",
+    "error": "no public port '9999/tcp' published",
+    "postgres": "17.6 running",
+    "gotrue": "v2.197.0 running; 75 migrations applied",
+    "postgrest": "16.5 running; 2 RPCs loaded",
+    "sqlInstall": true,
+    "cleanup": true,
+    "otherContainerIdsUnchanged": true,
+    "productionModified": false,
+    "result": "HOLD"
+  },
+  "correction": {
+    "runner": "MEI_V16_4_Private_Relay_Runtime.py",
+    "sha256": "2314d0071a8374be576492f1b86973bb76d3743aa7409d4948d5ae215e18502c",
+    "archive": "MEI_V16_4_Private_Relay_Runtime.zip",
+    "method": "Preserve internal network; remove port publication; use localhost HTTP relay via docker exec into disposable PG bash TCP transport to fixed auth/rest targets; verify private network and absent port bindings",
+    "localTests": "Python compile, HTTP GET/POST via actual Bash and local HTTP server with simulated Docker invocation, bundled PDF fixture, ZIP integrity PASS",
+    "actualDockerTransport": "NOT_EXECUTED",
+    "applicationSourceChanged": false
+  },
+  "remaining": "Operator V16.4 actual Docker/JWT/HTTP/PDF acceptance; no production deployment"
+}
