@@ -1,0 +1,33 @@
+{
+  "stage": "STEP1_SOURCE_INVENTORY_V2",
+  "status": "PARTIAL",
+  "priorEvidence": "02-source-inventory-v1.json",
+  "backendCommit": "9d03590d0409ec05044f03f4445801493d980b08",
+  "additionalBlobs": {
+    "src/modules/auth/routes.js": "c37b7b911b8f0ba663899984c965a99d0adf2f92",
+    "src/shared/passwordPolicy.js": "3597b5ba9bda7b01570a1c40fe73bfcac73d1e46",
+    "package-lock.json": "9abe423516dab347d892811f8b289108d53c017a",
+    "docs/research/developmental-assessment-validation-program-v1.md": "757d1fe6168c38f9f70f4fe5af67ca40d0862fee"
+  },
+  "routeMounts": [
+    "/api/auth",
+    "/api/payments",
+    "/api/ai-coach",
+    "/api/reports",
+    "/api/organizations",
+    "/api/validation",
+    "/api/command/test-lab"
+  ],
+  "reportDependencies": "developmental-report requires pdfkit and report-design-system; report routes require shared db/security/email; source identified, not executed",
+  "governance": "U1/U2 default; evidence version/population/use specific; evidence passport and portfolio gap register authoritative; product-specific release authorization not verified",
+  "liveFrontend": "Public runtime and registry URL retrieval unavailable via web; not evidence of outage or equivalence",
+  "liveBackend": "Render list_services denied: no workspace selected; connector requires explicit user confirmation of workspace before scoped query. Previously discovered workspace Syntropix.",
+  "productionModified": false,
+  "mainModified": false,
+  "remaining": [
+    "Confirm workspace Syntropix",
+    "Read-only active backend deploy identity",
+    "Obtain frontend deployment commit or byte-equivalence evidence",
+    "Verify MEI evidence passport and applicable release decision"
+  ]
+}
