@@ -14,43 +14,10 @@
     "desk": 50
   },
   "tally": {
-    "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report. / RETAIN + TEST": 2,
-    "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk, particularly with negative wording. Specialist focus: Do not infer objective prioritization quality from self-report. / RETAIN + TEST": 1,
-    "Strong relevance to Strategic Prioritization. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report. / RETAIN + TEST": 1,
-    "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk. Specialist focus: Do not infer objective prioritization quality from self-report. / RETAIN + TEST": 1,
-    "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints. / RETAIN + TEST": 3,
-    "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints. / RETAIN + TEST": 1,
-    "Strong relevance to Execution Accountability. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints. / REVISE CANDIDATE": 1,
-    "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important. / REVISE CANDIDATE": 3,
-    "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important. / RETAIN + TEST": 1,
-    "Strong relevance to People Development & Coaching. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important. / RETAIN + TEST": 1,
-    "Strong relevance to Team Psychological Safety Creation. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience. / RETAIN + TEST": 1,
-    "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience. / REVISE CANDIDATE": 2,
-    "Strong relevance to Team Psychological Safety Creation. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience. / REVISE CANDIDATE": 1,
-    "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience. / RETAIN + TEST": 1,
-    "Strong relevance to Conflict & Feedback Navigation. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality. / RETAIN + TEST": 1,
-    "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality. / RETAIN + TEST": 3,
-    "Strong relevance to Conflict & Feedback Navigation. Behaviour is directly anchored. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality. / RETAIN + TEST": 1,
-    "Strong relevance to Vision Articulation & Buy-In. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in. / RETAIN + TEST": 2,
-    "Strong relevance to Vision Articulation & Buy-In. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in. / RETAIN + TEST": 1,
-    "Strong relevance to Vision Articulation & Buy-In. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in. / RETAIN + TEST": 1,
-    "Strong relevance to Vision Articulation & Buy-In. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in. / REVISE CANDIDATE": 1,
-    "Strong relevance to Innovation Sponsorship. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes. / RETAIN + TEST": 1,
-    "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes. / RETAIN + TEST": 2,
-    "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes. / REVISE CANDIDATE": 1,
-    "Strong relevance to Innovation Sponsorship. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes. / RETAIN + TEST": 1,
-    "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Clarity should be checked for absolute wording. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence. / RETAIN + TEST": 1,
-    "Strong relevance to Stakeholder Network Building. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence. / REVISE CANDIDATE": 1,
-    "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence. / RETAIN + TEST": 1,
-    "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence. / REVISE CANDIDATE": 2,
-    "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence. / RETAIN + TEST": 2,
-    "Strong relevance to Organizational Representation & Upward Influence. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence. / REVISE CANDIDATE": 2,
-    "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence. / REVISE CANDIDATE": 1,
-    "Strong relevance to Composure & Decision Quality Under Load. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed. / REVISE CANDIDATE": 1,
-    "Strong relevance to Composure & Decision Quality Under Load. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed. / RETAIN + TEST": 1,
-    "Strong relevance to Composure & Decision Quality Under Load. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed. / RETAIN + TEST": 1,
-    "Strong relevance to Composure & Decision Quality Under Load. Behaviour is directly anchored. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Clinical/identity sensitivity is material and wording must remain explicitly non-diagnostic. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed. / RETAIN + TEST": 1,
-    "Strong relevance to Composure & Decision Quality Under Load. Behaviour is directly anchored. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed. / REVISE CANDIDATE": 1
+    "cognitive_test / RETAIN + TEST": 27,
+    "revise / RETAIN + TEST": 6,
+    "cognitive_test / REVISE CANDIDATE": 12,
+    "revise / REVISE CANDIDATE": 5
   },
   "issues": [],
   "rows": [
@@ -64,9 +31,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report.",
       "deskRationale": "Broad self-efficacy claim; test ceiling/desirability and interpretation of “genuinely matter most”."
     },
     {
@@ -79,9 +46,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk, particularly with negative wording. Specialist focus: Do not infer objective prioritization quality from self-report.",
+      "aiDisposition": "revise",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk, particularly with negative wording. Specialist focus: Do not infer objective prioritization quality from self-report.",
       "deskRationale": "Useful counter-keyed behaviour; test whether “real outcome” is understood consistently across roles."
     },
     {
@@ -94,9 +61,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report.",
       "deskRationale": "Concrete contrast helps comprehension; “asked twice” is colloquial/context-specific."
     },
     {
@@ -109,9 +76,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Strategic Prioritization. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Strategic Prioritization. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Do not infer objective prioritization quality from self-report.",
       "deskRationale": "Strong behavioural content; define/reference a recent work period in pretest."
     },
     {
@@ -124,9 +91,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk. Specialist focus: Do not infer objective prioritization quality from self-report.",
+      "aiDisposition": "revise",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Strategic Prioritization. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk. Specialist focus: Do not infer objective prioritization quality from self-report.",
       "deskRationale": "Captures boundary/prioritisation but may partly reflect power/hierarchy constraints."
     },
     {
@@ -139,9 +106,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
       "deskRationale": "“exact terms” is absolute; test unrealistic interpretation and ceiling."
     },
     {
@@ -154,9 +121,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Reverse-keying raises response-error risk. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
       "deskRationale": "Good counter-keyed content; “soft deadline” needs cross-sector comprehension check."
     },
     {
@@ -169,9 +136,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
       "deskRationale": "Relevant and concrete; opportunity varies by work type."
     },
     {
@@ -184,9 +151,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Execution Accountability. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
       "deskRationale": "“the moment” is overly absolute; test whether respondents interpret as timely rather than literally immediate."
     },
     {
@@ -199,9 +166,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Execution Accountability. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Execution Accountability. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Cross-role and cross-cultural portability should be tested. Specialist focus: Strong normativity/social desirability; distinguish accountability from context/system constraints.",
       "deskRationale": "“every open commitment” is extreme and depends on team size/work system. Candidate direction: timely visibility of material open commitments."
     },
     {
@@ -214,9 +181,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
+      "aiDisposition": "revise",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
       "deskRationale": "Knowing a growth edge for *each* person depends on team size/tenure and can reward confident inference. Candidate direction: recent development conversations establishing growth priorities."
     },
     {
@@ -229,9 +196,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
+      "aiDisposition": "revise",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
       "deskRationale": "Strong behaviour but assumes stretch-assignment opportunity; add N/A logic or broader developmental assignment wording if needed."
     },
     {
@@ -244,9 +211,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to People Development & Coaching. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to People Development & Coaching. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
       "deskRationale": "Good temporal/process content; test “actively work” interpretation."
     },
     {
@@ -259,9 +226,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
+      "aiDisposition": "revise",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
       "deskRationale": "Requires causal self-attribution for another person's growth. Candidate direction: concrete developmental action taken and follow-up, not claimed impact."
     },
     {
@@ -274,9 +241,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
+      "aiDisposition": "revise",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to People Development & Coaching. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Self-report cannot establish coaching effectiveness; follower evidence will be important.",
       "deskRationale": "“each person” and career direction may be unavailable/private. Candidate direction: regular discussion of development aspirations where relevant."
     },
     {
@@ -289,9 +256,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Team Psychological Safety Creation. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Team Psychological Safety Creation. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
       "deskRationale": "Strong observable manager response; double contrast curiosity/not irritation may be cognitively simple but desirability high."
     },
     {
@@ -304,9 +271,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
       "deskRationale": "Requires knowing whether team manages around temperament; also combines mood + expectations. Split/behaviouralise."
     },
     {
@@ -319,9 +286,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Team Psychological Safety Creation. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Team Psychological Safety Creation. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
       "deskRationale": "“genuinely” and “don't penalize” are highly desirable; respondent may not detect subtle retaliation. Candidate: observable response after dissent."
     },
     {
@@ -334,9 +301,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
       "deskRationale": "Clear but near-absolute consistency; test ceiling."
     },
     {
@@ -349,9 +316,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Team Psychological Safety Creation. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Psychological safety is relational/team climate; leader self-report cannot prove team experience.",
       "deskRationale": "Unsolicited input depends on team personalities/culture/opportunity. Better as impact/context indicator or manager behaviour enabling input."
     },
     {
@@ -364,9 +331,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Conflict & Feedback Navigation. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Conflict & Feedback Navigation. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
       "deskRationale": "Double criterion: clarity + not watered down; cognitive test whether single judgement is possible."
     },
     {
@@ -379,9 +346,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
       "deskRationale": "Relevant; “real conflict” interpretation needs examples/probe."
     },
     {
@@ -394,9 +361,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
       "deskRationale": "Strong; test whether “actually driving” implies unjustified certainty."
     },
     {
@@ -409,9 +376,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Conflict & Feedback Navigation. Behaviour is directly anchored. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Conflict & Feedback Navigation. Behaviour is directly anchored. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
       "deskRationale": "Follow-up is observable; “actual issue is resolved” is an inference. Candidate may focus on checking whether concerns remain."
     },
     {
@@ -424,9 +391,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Conflict & Feedback Navigation. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate low conflict, conflict avoidance and feedback confidence from navigation quality.",
       "deskRationale": "Clear and specific; cultural directness may influence endorsement."
     },
     {
@@ -439,9 +406,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Vision Articulation & Buy-In. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Vision Articulation & Buy-In. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
       "deskRationale": "Concrete; assumes strategic change exposure. Opportunity handling needed."
     },
     {
@@ -454,9 +421,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Vision Articulation & Buy-In. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Vision Articulation & Buy-In. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
       "deskRationale": "Relevant; “more than once” is not always necessary, so context probe required."
     },
     {
@@ -469,9 +436,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Vision Articulation & Buy-In. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
+      "aiDisposition": "revise",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Vision Articulation & Buy-In. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
       "deskRationale": "Good construct fit; transparent desirability."
     },
     {
@@ -484,9 +451,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Vision Articulation & Buy-In. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Vision Articulation & Buy-In. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
       "deskRationale": "“rally around” is vague/culturally loaded and depends on team reaction. Candidate: manager checks understanding/commitment and addresses concerns."
     },
     {
@@ -499,9 +466,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Vision Articulation & Buy-In. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Vision Articulation & Buy-In. Behaviour is directly anchored. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Avoid assuming self-rated vision communication creates actual buy-in.",
       "deskRationale": "Strong observable practice; retain."
     },
     {
@@ -514,9 +481,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Innovation Sponsorship. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
+      "aiDisposition": "revise",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Innovation Sponsorship. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
       "deskRationale": "Useful distinction; “publicly” may be inappropriate in some contexts. Test whether visible/explicit is better."
     },
     {
@@ -529,9 +496,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
       "deskRationale": "Risk context varies; cognitive-test “real risk” and governance constraints."
     },
     {
@@ -544,9 +511,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
       "deskRationale": "“protect someone” can imply shielding accountability; “good-faith” ambiguous. Candidate: respond proportionately to a well-reasoned experiment that fails."
     },
     {
@@ -559,9 +526,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Innovation Sponsorship. There is useful behavioural context, but the response remains partly self-evaluative. Very high impression-management risk; a desirable answer is comparatively easy to infer. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
       "deskRationale": "Measures stated decision philosophy more than behaviour; test incremental value."
     },
     {
@@ -574,9 +541,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Innovation Sponsorship. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
+      "aiDisposition": "revise",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Innovation Sponsorship. The wording is primarily self-perceptual/ability-like rather than directly observable. Very high impression-management risk; a desirable answer is comparatively easy to infer. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate stated support for innovation from observable sponsorship and outcomes.",
       "deskRationale": "Relevant decision-quality principle; strong desirability, consider scenario-based complement."
     },
     {
@@ -589,9 +556,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Clarity should be checked for absolute wording. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Clarity should be checked for absolute wording. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
       "deskRationale": "“different department” excludes small/flat organizations; broaden to another function/group outside immediate team."
     },
     {
@@ -604,9 +571,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Stakeholder Network Building. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Stakeholder Network Building. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
       "deskRationale": "Success finding “right person” depends on org size/knowledge systems. Candidate: uses cross-boundary relationships to locate expertise."
     },
     {
@@ -619,9 +586,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
       "deskRationale": "Good proactive networking content; “before I need anything” can sound instrumental—test wording."
     },
     {
@@ -634,9 +601,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
       "deskRationale": "“otherwise disconnected” requires network knowledge respondents may not possess. Candidate: maintains working relationships across groups that rarely work together."
     },
     {
@@ -649,9 +616,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Stakeholder Network Building. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Cross-role and cross-cultural portability should be tested. Specialist focus: Separate networking activity from network quality, brokerage and influence.",
       "deskRationale": "Measures comfort/social initiation partly rather than network-building behaviour. Candidate: willingness/action to contact unfamiliar relevant colleagues when needed."
     },
     {
@@ -664,9 +631,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
       "deskRationale": "Strong construct fit; “technical” is role-specific. Candidate broaden to complex/team constraints."
     },
     {
@@ -679,9 +646,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
       "deskRationale": "Strong anticipatory upward-management behaviour; retain."
     },
     {
@@ -694,9 +661,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Organizational Representation & Upward Influence. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
+      "aiDisposition": "revise",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Organizational Representation & Upward Influence. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
       "deskRationale": "“actually respond to” depends on senior stakeholder power/resources. Candidate: frames evidence, trade-offs and consequences clearly."
     },
     {
@@ -709,9 +676,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Organizational Representation & Upward Influence. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Organizational Representation & Upward Influence. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
       "deskRationale": "“as deliberate” lacks behavioural anchor and compares two broad domains. Candidate: regular proactive upward communication of needs/risks/progress."
     },
     {
@@ -724,9 +691,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Organizational Representation & Upward Influence. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. Adjacent-construct contamination should be tested. Role opportunity/hierarchy/culture materially affects portability. Specialist focus: Structural status/political opportunity may confound upward influence.",
       "deskRationale": "Visibility may be culturally/organizationally constrained and can read as self-promotion. Candidate: ensures relevant stakeholders receive accurate evidence of team outcomes."
     },
     {
@@ -739,9 +706,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Composure & Decision Quality Under Load. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
+      "aiDisposition": "revise",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Composure & Decision Quality Under Load. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
       "deskRationale": "“holds steady” from routine day to genuine crisis is extreme and difficult to self-calibrate. Candidate: behavioural decision-process item under pressure."
     },
     {
@@ -754,9 +721,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Composure & Decision Quality Under Load. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Composure & Decision Quality Under Load. There is useful behavioural context, but the response remains partly self-evaluative. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
       "deskRationale": "Strong process item; test ability to self-observe narrowing in real time."
     },
     {
@@ -769,9 +736,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Composure & Decision Quality Under Load. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Composure & Decision Quality Under Load. The wording is primarily self-perceptual/ability-like rather than directly observable. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
       "deskRationale": "Relevant; overlaps SPRI under load—test discriminant structure."
     },
     {
@@ -784,9 +751,9 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Composure & Decision Quality Under Load. Behaviour is directly anchored. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Clinical/identity sensitivity is material and wording must remain explicitly non-diagnostic. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "RETAIN + TEST",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Composure & Decision Quality Under Load. Behaviour is directly anchored. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Clinical/identity sensitivity is material and wording must remain explicitly non-diagnostic. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
       "deskRationale": "Strong compensatory behaviour; retain."
     },
     {
@@ -799,11 +766,12 @@
       "aiDimMatch": true,
       "aiReverseMatch": true,
       "deskDimMatch": true,
-      "aiDisposition": "Strong relevance to Composure & Decision Quality Under Load. Behaviour is directly anchored. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
+      "aiDisposition": "cognitive_test",
       "deskDisposition": "REVISE CANDIDATE",
-      "aiRationale": "fc3277609366dcd733112f02d0a955af31dc9becd39ec07f517eb94e94569098",
+      "aiRationale": "Strong relevance to Composure & Decision Quality Under Load. Behaviour is directly anchored. Material social-desirability risk. High construct/criterion contamination risk; interpretation needs behavioural or external corroboration. Some clinical/identity over-interpretation risk should be probed. Cross-role and cross-cultural portability should be tested. The main concern is evidentiary/response-process, not necessarily defective wording; retain provisionally for cognitive testing. Specialist focus: Composure must not be equated with decision quality; behavioural evidence needed.",
       "deskRationale": "“just as clearly” is absolute and communication is adjacent construct. Candidate: uses deliberate clarity/check-back behaviour under pressure."
     }
   ],
-  "limitations": "No item replacement, empirical validation, or final adjudication. AI-only and desk-only revision dispositions must both be addressed in step 4."
+  "limitations": "No item replacement, empirical validation, or final adjudication. AI-only and desk-only revision dispositions must both be addressed in step 4.",
+  "correction": "Initial receipt used positional column indices one too high for disposition/rationale; corrected using CSV header-derived field indices. Identity checks unaffected. Supersedes initial tally."
 }
