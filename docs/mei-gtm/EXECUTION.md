@@ -16,13 +16,13 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 7. Verify scoring implementation — PASS_SCOPED: V14 synthetic SQL 20/20, V16.4 real JWT/HTTP/PDF 58/58, V17 frontend source logic 13/13 and V17.1 browser real JWT/HTTP/PDF 85/85 operator checks PASS. Evidence/24-v17-browser-acceptance.json commit f8cc80167b9cb0c7881cd6cd143c8567339639a0. Exact frontend/backend pinned. Full server/schema bypass review, identity lifecycle and commercial compatibility remain open at Steps 17, 21–24 and G2/G3/G6/G7.
 8. Execute deterministic scoring tests — PASS_SCOPED frontend pure function and actual backend Node v22.16.0 exact-blob regression 2/2, 600 profiles; evidence/13-runtime-verification.json commit 3af42fbba79df8a71d637906791d6f8001280414. Frontend Node replay and integrated G2 remain open.
 9. Establish runtime/report baseline — PASS_SCOPED: actual Chrome questionnaire, lost acknowledgment recovery, stored score parity and downloaded PDF parity accepted under V17.1 synthetic fixture. Actual PDF visual artifact not inspected, hosted/custom-domain and full schema/server parity remain open at Steps 10,16,24–26.
-10. Review actual report — PARTIAL: baseline source audit completed; actual premium PDF and browser visual inspection pending.
-11. Correct interpretation language — PARTIAL: deterministic premium model and exclusive MEI browser renderer implemented; actual runtime and remaining intake/marketing claims review pending.
-12. Upgrade report UI/UX — PARTIAL: premium PDF and scoped responsive browser styling committed; actual rendering and visual acceptance pending.
-13. Verify personalized development plan — PARTIAL: 600 scoped model profile checks, existing contract, 3 phases/12 activities; actual browser/PDF rendering pending.
+10. Review actual report — PARTIAL: V18.1 actual premium PDF and browser content checks pass; direct inspection of retained synthetic PDF and screenshots pending.
+11. Correct interpretation language — PARTIAL: deterministic premium model and exclusive MEI browser renderer pass V18.1 runtime acceptance; direct report copy and remaining intake/marketing claims review pending.
+12. Upgrade report UI/UX — PARTIAL: actual premium PDF/browser and mobile overflow check pass; visual review pending.
+13. Verify personalized development plan — PASS_SCOPED: 600 model profile checks and V18.1 actual browser/PDF capability and plan content acceptance; 3 phases/12 activities; not empirical efficacy.
 14. Verify AI and fallback — OPEN.
 15. Synthetic profile tests — OPEN.
-16. PDF and mobile tests — OPEN.
+16. PDF and mobile tests — PARTIAL: actual 11-page PDF, numerical/content parity, mobile overflow and screenshot capture PASS_SCOPED; direct visual and broader device acceptance pending.
 17. Privacy/auth/recovery — OPEN.
 18. Landing page — OPEN.
 19. Functional automated demo — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-Steps 7–9 historical PASS_SCOPED at V17.1 pins retained. V18 operator stopped at INSTALL_MEI_SQL because runner selected first fingerprint entry (JavaScript); no SQL application defect established. V18.1 explicit SQL path, exact byte fingerprint and pre-install equality guard implemented; reordered dictionary and wrong input rejection tests PASS; syntax and bundle PASS. Evidence/26-v18-sql-input-correction.json commit bb509ee7a3159e9be2f50d0c4224a67ace832b29. Execute V18.1 once and inspect actual report artifacts. Steps 10–13 PARTIAL; 9/27 scoped; all release gates OPEN. No application or production changes.
+V18.1 premium browser real JWT/HTTP/PDF operator 96/96 PASS_SCOPED; evidence/27-v18-premium-runtime-acceptance.json commit 6c519498bc53cedd99cd411e8f4c136a91c7bbd2. Steps 1–9 and 13 scoped accepted (10/27, 37.0%); Steps 10–12 and 16 partial pending actual retained synthetic PDF and screenshot visual review and remaining claims audit. Next inspect artifacts, then Step 14 grounded coaching/fallback; reuse accepted exact candidate evidence, no standalone reruns. Full server/schema, hosted, commercial and governance gates remain open. No production deployment.
