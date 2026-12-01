@@ -1,0 +1,159 @@
+{
+  "stage": "STEP4_AI_DESK_ADJUDICATION",
+  "status": "PASS_SCOPED_DECISIONS_ONLY",
+  "sourceReceiptBlob": "4bb4c36001cf0613b78a5f29740c51dc0c09b69e",
+  "method": "Adjudicate union of historical review flags; reuse existing 17-item candidate spec at backend 9d03590d0409ec05044f03f4445801493d980b08 docs/research/mei-core-candidate-revision-spec-v0.1.md; no silent canonical edits.",
+  "counts": {
+    "flagged": 23,
+    "candidateResearchOnly": 17,
+    "retainWithTest": 6,
+    "otherRetainWithTest": 27
+  },
+  "decisions": [
+    {
+      "id": 3,
+      "dim": "SPRI",
+      "decision": "retain_test",
+      "rationale": "Retains useful counter-keyed trade-off; test meaning of real outcome and pressure to comply."
+    },
+    {
+      "id": 15,
+      "dim": "SPRI",
+      "decision": "retain_test",
+      "rationale": "Retains boundary-setting signal; test hierarchy constraints; do not interpret as assertiveness or ability."
+    },
+    {
+      "id": 34,
+      "dim": "EXAC",
+      "decision": "candidate",
+      "rationale": "Keep historical candidate; removes exhaustive recall; probe visibility and team size."
+    },
+    {
+      "id": 42,
+      "dim": "PDCO",
+      "decision": "candidate",
+      "rationale": "Keep candidate; dialogue rather than inferred growth edge; test opportunity."
+    },
+    {
+      "id": 44,
+      "dim": "PDCO",
+      "decision": "retain_test",
+      "rationale": "Concrete stretch assignment behaviour; eligibility/context caveat and opportunity probe."
+    },
+    {
+      "id": 50,
+      "dim": "PDCO",
+      "decision": "candidate",
+      "rationale": "Keep candidate; action/follow-up rather than causal effect; probe double-barrel."
+    },
+    {
+      "id": 60,
+      "dim": "PDCO",
+      "decision": "candidate",
+      "rationale": "Keep candidate; respect privacy and relevance; probe exclusions."
+    },
+    {
+      "id": 64,
+      "dim": "TPSC",
+      "decision": "candidate",
+      "rationale": "Keep candidate; avoids inferred team response; check overlap with 74 and CDQL."
+    },
+    {
+      "id": 68,
+      "dim": "TPSC",
+      "decision": "candidate",
+      "rationale": "Refine candidate to observable response: When someone challenges my view, I ask them to explain their reasoning before I respond to the substance of the challenge. Test whether asking is appropriate and overlaps feedback."
+    },
+    {
+      "id": 80,
+      "dim": "TPSC",
+      "decision": "candidate",
+      "rationale": "Keep candidate; opportunity provision not experienced safety."
+    },
+    {
+      "id": 106,
+      "dim": "VABI",
+      "decision": "retain_test",
+      "rationale": "Useful strategy translation signal; test self-efficacy versus actual behaviour and avoid buy-in claims."
+    },
+    {
+      "id": 110,
+      "dim": "VABI",
+      "decision": "candidate",
+      "rationale": "Refine candidate: After setting a direction, I ask team members what concerns they have about putting it into practice. Avoid duplication of 118 understanding check."
+    },
+    {
+      "id": 122,
+      "dim": "INSP",
+      "decision": "retain_test",
+      "rationale": "Useful distinction between process and outcome; test public/private feedback norms and opportunity."
+    },
+    {
+      "id": 128,
+      "dim": "INSP",
+      "decision": "candidate",
+      "rationale": "Keep candidate; proportionate learning/accountability; probe meaning of well-reasoned."
+    },
+    {
+      "id": 138,
+      "dim": "INSP",
+      "decision": "retain_test",
+      "rationale": "Useful decision philosophy; not proof of actual decision behaviour; test scenario complement later."
+    },
+    {
+      "id": 144,
+      "dim": "SNBU",
+      "decision": "candidate",
+      "rationale": "Keep candidate; actual network use rather than success; probe access."
+    },
+    {
+      "id": 150,
+      "dim": "SNBU",
+      "decision": "candidate",
+      "rationale": "Keep candidate; cross-group relationships rather than inferred brokerage; probe flat organizations."
+    },
+    {
+      "id": 156,
+      "dim": "SNBU",
+      "decision": "candidate",
+      "rationale": "Keep candidate; action rather than comfort; probe access constraints."
+    },
+    {
+      "id": 168,
+      "dim": "ORUI",
+      "decision": "candidate",
+      "rationale": "Keep candidate; framing not stakeholder compliance; probe multiple components."
+    },
+    {
+      "id": 172,
+      "dim": "ORUI",
+      "decision": "candidate",
+      "rationale": "Keep candidate; proactive communication; check overlap with 164 and 176."
+    },
+    {
+      "id": 176,
+      "dim": "ORUI",
+      "decision": "candidate",
+      "rationale": "Keep candidate; accurate outcome representation rather than self-promotion."
+    },
+    {
+      "id": 182,
+      "dim": "CDQL",
+      "decision": "candidate",
+      "rationale": "Keep candidate; process under pressure; test overlap with prioritization."
+    },
+    {
+      "id": 198,
+      "dim": "CDQL",
+      "decision": "candidate",
+      "rationale": "Refine candidate: When communicating a decision under pressure, I check whether the people affected understand what they need to do next. Test overlap with communication and VABI."
+    }
+  ],
+  "releaseInstrument": "Preserve exact canonical v1 50 items/10 dimensions/3 reverse keys; no candidate promoted. Restricted self-report developmental interpretation only, subject to governance acceptance. Candidate wording requires qualified review and actual target-user cognitive pretest before promotion; AI desk review is not a substitute. Existing canonical risks remain material and must be explicitly accepted or block release.",
+  "controls": [
+    "No claims of demonstrated performance, team climate, actual decision quality or promotion readiness",
+    "Report contextual opportunity and self-report limitations; no norms; eligible current people managers with sufficient relevant exposure, not untested aspirants",
+    "Do not add N/A or change scoring scale without version-specific review"
+  ],
+  "productionModified": false
+}
