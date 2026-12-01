@@ -1,0 +1,30 @@
+{
+  "stage": "MEI_V18_1_SQL_INPUT_CORRECTION",
+  "operatorV18": {
+    "backend": "d8a2f458c335d62b2a77385fe8594d1229ab9f4c",
+    "frontend": "47d5b0af71ff2bb9339623f7abf96fedc8acf0aa",
+    "failedStage": "INSTALL_MEI_SQL",
+    "error": "PostgreSQL syntax error at or near 'use strict'",
+    "exactPinsAndChromeProbe": true,
+    "cleanup": true,
+    "otherContainerIdsUnchanged": true,
+    "productionModified": false,
+    "result": "HOLD"
+  },
+  "rootCause": "Actual V18 bundled Python installer selects first PINS entry; new JavaScript model precedes SQL. Exact SQL blob fetched from backend commit and independently identified as SQL, not JavaScript.",
+  "correction": {
+    "path": "docs/mei-gtm/atomic-completion-candidate.sql",
+    "sqlBlob": "f06f54202655e2c7cf5663da19b33c2dadf5da3b",
+    "archive": "MEI_V18_1_Premium_Renderer_Runtime.zip",
+    "archiveSHA256": "e18d3c21dcf7658d6c3ce78bda37f01a8cf8fc7a7baac593cc7a6f529d85ba15",
+    "scriptSHA256": "e56ce1829cba15f6dd83f44984efc4666f4364b3d1a85e2d97a3eece8af74244",
+    "changes": [
+      "Explicit path and independent byte-level Git blob hash; SQL header/BEGIN/COMMIT/table guards before Docker creation",
+      "Revalidate unchanged bytes immediately before install; send preverified text to psql"
+    ],
+    "tests": "Actual helper reordered synthetic fingerprint dictionary PASS; JavaScript replacement rejected PASS; wrapper/inner compile, node --check, bundled PDF extractor self-test, ZIP integrity/byte equality PASS",
+    "actualDockerRuntime": "PENDING",
+    "applicationSourceChanged": false
+  },
+  "remaining": "Run V18.1 once; actual premium browser/PDF acceptance and visual artifact review remain pending."
+}
