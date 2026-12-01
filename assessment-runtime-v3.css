@@ -103,3 +103,22 @@
 .referral-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
 .referral-actions{justify-content:flex-start}
 @media(max-width:700px){.referral-fields{grid-template-columns:1fr}}
+
+/* MEI V18: scoped developmental report, no shared assessment changes */
+#mei-premium-report{color:#23392e;display:grid;gap:24px;overflow-wrap:anywhere}
+#mei-premium-report .mei-cover{background:#18372c;color:#f7f9f4;border-radius:20px;padding:clamp(24px,5vw,56px)}
+#mei-premium-report .mei-cover h1{color:#fff;font-size:clamp(28px,5vw,48px);line-height:1.1}
+#mei-premium-report .mei-cover p,#mei-premium-report .mei-cover .kicker{color:#d5e4d7}
+#mei-premium-report .mei-score{display:grid;gap:8px;margin:28px 0}
+#mei-premium-report .mei-score strong{font-size:clamp(36px,7vw,64px);font-variant-numeric:tabular-nums;color:#fff}
+#mei-premium-report .panel{background:#fbfaf6;color:#23392e;border:1px solid #dbe5d8;padding:clamp(18px,4vw,32px);border-radius:16px}
+#mei-premium-report h2,#mei-premium-report h3,#mei-premium-report h4{color:#18372c}
+#mei-premium-report p{line-height:1.65;color:#43574b}
+#mei-premium-report .mei-meter{margin:16px 0}
+#mei-premium-report .mei-meter>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#mei-premium-report .mei-meter strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+#mei-premium-report progress{display:block;width:100%;height:10px;accent-color:#60947a;margin-top:8px}
+#mei-premium-report .mei-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#mei-premium-report .mei-card{border:1px solid #dbe5d8;background:#fff;border-radius:12px;padding:18px;min-width:0}
+#mei-premium-report .mei-phase{margin-top:28px}
+@media(max-width:650px){#mei-premium-report .mei-grid{grid-template-columns:minmax(0,1fr)}#mei-premium-report{gap:16px}}
