@@ -1,0 +1,35 @@
+{
+  "stage": "MEI_V18_PREMIUM_RENDERER_INTEGRATION",
+  "backendCommit": "d8a2f458c335d62b2a77385fe8594d1229ab9f4c",
+  "frontendCommit": "47d5b0af71ff2bb9339623f7abf96fedc8acf0aa",
+  "blobs": {
+    "model": "910800ff2a41d8f2d2f069ccd0e53eb4f177d516",
+    "pdf": "3a004691e6d5f38692176beaa0ec041705e0744c",
+    "routes": "2a976798290ba9b1a339e53e57fd85672c9bd3ae",
+    "frontend": "4af27b4e5bf2a7206aa7b2a3f29583f53ecf07de",
+    "css": "f2ae48c642c2ba359dab1480118a2afa7d00a191"
+  },
+  "tests": {
+    "sourceParse": "PASS",
+    "focusedChecks": 9,
+    "passed": 9,
+    "method": "Exact source model and contract execution; frontend stored payload validation with injected scope; PDF layout sink approximate text metrics, not PDFKit",
+    "priorModelProfileChecks": 600,
+    "layoutSinkPages": 11
+  },
+  "runner": {
+    "archive": "MEI_V18_Premium_Renderer_Runtime.zip",
+    "sha256": "7a89fff809946bcb5931228563a4f60874a2bf97095facae005f1bcd02f4b83e",
+    "scriptSha256": "16f81894ab49908162a64ca25ffe0ce6a9e20f24082789e9927be2a9ea310187",
+    "localVerification": "Python compile, Node harness syntax, bundled extractor self-test, ZIP integrity PASS",
+    "operatorExecution": "PENDING",
+    "scope": "Adapt V17.1 exact isolated browser harness for changed renderer, 11 PDF pages, score parity, 12 activities, 390px overflow check, retain synthetic PDF and two viewport screenshots for visual inspection. Existing synthetic payment fixture; no hosted or production-equivalent acceptance."
+  },
+  "limitations": [
+    "Actual PDFKit rendering and visual inspection not executed here; dependency unavailable",
+    "Actual browser regression and responsive acceptance pending",
+    "Shared source files changed; previous V17.1 evidence applies to prior pins, regression required",
+    "AI coach, commercial and governance remain open"
+  ],
+  "productionModified": false
+}
