@@ -1,0 +1,30 @@
+{
+  "stage": "MEI_AUTHENTICATED_API_V15",
+  "status": "PASS_SCOPED_MOCK_ROUTE_LOGIC",
+  "backendCommit": "3c71081d4025cd7d2726819cd9d9062c2bb746aa",
+  "routeCommit": "3998ae3acbd71c7085967ff50c47e94a718b89d4",
+  "blobs": {
+    "meiRoutes": "8a75db17df4fc7712989dcdb3fe00793134b77cf",
+    "meiCompletionService": "b72e420986e359efa7ef3b6f34c6a4bbdb4e0e81",
+    "meiScoring": "b9bc5709e0f941dc929c90e39029c89bd6212a1d",
+    "reportsRoutes": "16c84bf19fe3e9d07d3b07df7e829409617a60ac"
+  },
+  "testCommit": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+  "method": "Reconstructed three source files in temporary directory; git hash-object matched all three; node --check passed all three; node --test route-test.cjs, v22.16.0. Repository test saved with relative import paths adapted, not separately executed.",
+  "result": {
+    "tests": 9,
+    "pass": 9,
+    "fail": 0,
+    "skipped": 0,
+    "durationMs": 92.43592
+  },
+  "limitations": [
+    "Express, Supabase getUser/database, PDFKit simulated with test doubles; no real HTTP/JWT or PDF bytes",
+    "Named legacy endpoint guard source committed, not executed; alias/alternative routes and AI bypass review remain open",
+    "Disabled by default, no deployment",
+    "Only approved UPI/recovery SQL scope; corporate/PayPal and expired reservation recovery unresolved",
+    "Existing email mapping requires unambiguous pre-existing participant; lifecycle and revocation review needed",
+    "Frontend new API integration not implemented; PDF baseline only, not premium report"
+  ],
+  "productionModified": false
+}
