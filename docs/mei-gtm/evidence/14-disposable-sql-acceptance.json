@@ -1,0 +1,36 @@
+{
+  "stage": "MEI_DISPOSABLE_RUNTIME_V1",
+  "provenance": "Founder-supplied operator execution receipt, 2026-12-01; not independently rerun by assistant.",
+  "source": "a6750c8ede8ca3313f7b35f96973c0c410cac1fe",
+  "sql_blob": "f06f54202655e2c7cf5663da19b33c2dadf5da3b",
+  "checks": {
+    "EXACT_COMMIT": true,
+    "EXACT_SQL_BLOB": true,
+    "PG17_6": true,
+    "NETWORK_NONE": true,
+    "SQL_INSTALL": true,
+    "ANON_EXECUTE_DENIED": true,
+    "AUTHENTICATED_EXECUTE_DENIED": true,
+    "CROSS_OWNER_RESERVE_DENIED": true,
+    "CONCURRENT_RESERVATION_SINGLE_ID": true,
+    "SINGLE_RESERVATION_ROW": true,
+    "CROSS_OWNER_COMPLETE_DENIED": true,
+    "MISMATCHED_OVERALL_DENIED": true,
+    "INVALID_DIMENSIONS_DENIED": true,
+    "CONCURRENT_COMPLETION_SINGLE_ID": true,
+    "SINGLE_REPORT_ROW": true,
+    "STORED_SCORE_PARITY": true,
+    "COMPLETION_REPLACEMENT_DENIED": true,
+    "SAME_OWNER_RETRY": true,
+    "DISPOSABLE_CLEANUP": true,
+    "OTHER_CONTAINER_IDS_UNCHANGED": true
+  },
+  "production_modified": false,
+  "image_id": "sha256:00bc86618629af00d2937fdc5a5d63db3ff8450acf52f0636ec813c7f4902929",
+  "result": "PASS_SCOPED_SYNTHETIC_SQL",
+  "limitations": [
+    "Reduced synthetic fixture, not production schema restoration",
+    "Direct SQL roles and explicit user IDs, not real JWT authentication",
+    "No mounted API, browser, PDF, payment or governance acceptance"
+  ]
+}
