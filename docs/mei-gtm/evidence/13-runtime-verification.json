@@ -1,0 +1,27 @@
+{
+  "stage": "STEP7_8_RUNTIME_VERIFICATION_V13",
+  "status": "PASS_SCOPED_NODE_BACKEND_ONLY",
+  "backendExactCommit": "a6750c8ede8ca3313f7b35f96973c0c410cac1fe",
+  "sqlBlob": "f06f54202655e2c7cf5663da19b33c2dadf5da3b",
+  "scorerBlob": "b9bc5709e0f941dc929c90e39029c89bd6212a1d",
+  "testBlob": "6b3dcba20b11e44e0f6edba001f3386ee07ea417",
+  "method": "Reconstructed retrieved source files in disposable local directory, verified both with git hash-object against GitHub blob SHA, ran node --test test/mei-scoring.test.js under v22.16.0.",
+  "nodeResult": {
+    "tests": 2,
+    "pass": 2,
+    "fail": 0,
+    "skipped": 0,
+    "profiles": 600,
+    "durationMs": 105.13274
+  },
+  "runtimeAvailability": "Node and git available; postgres, psql and docker absent; external dependency retrieval not established.",
+  "operatorRunner": "MEI_Disposable_Runtime_Verification.py supplied as downloadable artifact; Python syntax compile PASS, Docker execution NOT performed. Uses exact commit/blob, existing postgres:17.6 image, synthetic reduced fixture and network none; does not represent full production schema or actual JWT.",
+  "remaining": [
+    "Disposable SQL run and concurrency receipt",
+    "Actual JWT and route integration",
+    "Payment and recovery security",
+    "Completion-bound PDF parity",
+    "Governance"
+  ],
+  "productionModified": false
+}
