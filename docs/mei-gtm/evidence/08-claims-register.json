@@ -1,0 +1,50 @@
+{
+  "stage": "STEP6_CLAIMS_REGISTER",
+  "status": "PASS_SCOPED_DRAFT_POLICY_FROZEN",
+  "governance": "E1 U2 A0 evidence_build; zero recorded claims/release reviews in prior evidence 04. This branch register is a proposed restricted policy, not a live governance approval.",
+  "permittedDesignClaims": [
+    "50-item, ten-dimension developmental self-report",
+    "Research-informed framework; internally desk-reviewed (not independently validated)",
+    "Explore reported managerial and leadership-related practices",
+    "Identify relative development priorities and reflection opportunities"
+  ],
+  "conditionalFunctionalClaims": [
+    {
+      "claim": "Personalized downloadable report and 30–60–90 day plan",
+      "gate": "G4"
+    },
+    {
+      "claim": "Automated AI-assisted development recommendations",
+      "gate": "G5 and AI class review"
+    },
+    {
+      "claim": "12–15 minute completion",
+      "gate": "G3 measured runtime"
+    },
+    {
+      "claim": "Automated paid delivery and recovery",
+      "gate": "G7"
+    },
+    {
+      "claim": "Corporate assessment delivery and aggregated insights",
+      "gate": "G6/G7, consent and verified feature"
+    }
+  ],
+  "prohibited": [
+    "Psychometrically validated, certified or independently endorsed",
+    "Predicts actual performance, leadership potential, hiring suitability or promotion readiness",
+    "Population percentile, norms or validated cut scores",
+    "Actual team climate, employee growth, innovation outcomes, objective decision quality or neurological measures",
+    "High-stakes employment decision use or automated consequential decisions",
+    "Guaranteed improvement, unbiased or culture-free assessment"
+  ],
+  "requiredDisclosure": "MEI is a research-informed developmental self-report for current people managers with relevant workplace experience. Scores describe responses to configured items, not independently observed performance or validated population norms. Use for reflection and development only; not for hiring, promotion, termination or clinical decisions.",
+  "surfaceControls": [
+    "Apply to runtime, report, PDF, landing page, demo, marketing and coach; verify all in later gates",
+    "Use qualified report labels in evidence 07; avoid archetypes implying actual capability or rarity",
+    "Suppress MEI population percentile in every output including PDF and AI context",
+    "Do not invent achievements or team feedback; AI cannot change deterministic scores",
+    "No governance DB changes in this step; register/clear through applicable governance before activation"
+  ],
+  "productionModified": false
+}
