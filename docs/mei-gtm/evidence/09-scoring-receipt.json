@@ -1,0 +1,96 @@
+{
+  "stage": "STEP7_8_FRONTEND_SCORING",
+  "sourceCommit": "35f0992756f2085655dfc7271386b29a6b902eb1",
+  "sourceBlob": "0bc2c4fb47e2f05cec90d0a8341e1810a99c1c72",
+  "testCommit": "7ae7d6b56bcfa434819be788cc9a22796660f79c",
+  "method": "Executed exact meiScore function in JS isolate before serializing same function into runtime; replay Node test saved but not executed in Node/browser.",
+  "checks": [
+    {
+      "label": "min",
+      "pass": true
+    },
+    {
+      "label": "max",
+      "pass": true
+    },
+    {
+      "label": "balanced",
+      "pass": true
+    },
+    {
+      "label": "all dimensions min/max",
+      "pass": true
+    },
+    {
+      "label": "reverse 3",
+      "pass": true
+    },
+    {
+      "label": "reverse 15",
+      "pass": true
+    },
+    {
+      "label": "reverse 23",
+      "pass": true
+    },
+    {
+      "label": "reject 0",
+      "pass": true
+    },
+    {
+      "label": "reject 7",
+      "pass": true
+    },
+    {
+      "label": "reject 1.5",
+      "pass": true
+    },
+    {
+      "label": "reject 6",
+      "pass": true
+    },
+    {
+      "label": "reject null",
+      "pass": true
+    },
+    {
+      "label": "reject NaN",
+      "pass": true
+    },
+    {
+      "label": "reject Infinity",
+      "pass": true
+    },
+    {
+      "label": "missing",
+      "pass": true
+    },
+    {
+      "label": "extra",
+      "pass": true
+    },
+    {
+      "label": "wrong key same count",
+      "pass": true
+    },
+    {
+      "label": "wrong reverse metadata",
+      "pass": true
+    },
+    {
+      "label": "duplicate definition",
+      "pass": true
+    },
+    {
+      "label": "deterministic 600 profiles independent arithmetic",
+      "pass": true
+    }
+  ],
+  "remaining": [
+    "Backend authoritative score validation and persistence parity",
+    "PDF output parity",
+    "Actual browser runtime acceptance",
+    "Shared five-point module remains unchanged; runtime has zero references"
+  ],
+  "productionModified": false
+}
