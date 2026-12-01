@@ -1,0 +1,23 @@
+{
+  "stage": "STEP7_ATOMIC_COMPLETION_CANDIDATE",
+  "status": "PARTIAL_UNAPPLIED_UNMOUNTED",
+  "sqlCommit": "c585309aefb38d1e65cbbd2a6d82e490b869bd52",
+  "adapterCommit": "a6750c8ede8ca3313f7b35f96973c0c410cac1fe",
+  "scope": "Approved UPI/recovery only, not automated payment acceptance. Corporate and PayPal excluded from this candidate pending secure binding; no bypass.",
+  "design": [
+    "Row locks on entitlement and approval; unique approval and entitlement identities; same-owner retry returns existing reservation",
+    "Completion row lock; authoritative score validation; atomic assessment_data insert and completion update; idempotent same-score replay; reject differing scores",
+    "Service-role-only invoker functions, RLS enabled, no raw response storage; adapter requires independent verified identity injected by server",
+    "Read completion by exact ID and authenticated owner; no caller-provided score in read"
+  ],
+  "limitations": [
+    "SQL not executed or reviewed by independent reviewer; no PostgreSQL or Docker binary available in current container",
+    "Unapplied SQL design under docs, not migration; no runtime schema changes",
+    "Adapter not mounted, no real identity verifier yet, no PDF generation",
+    "Expired reservation recovery deliberately fail closed; needs controlled recovery policy",
+    "Existing legacy routes can still bypass this candidate; must close MEI-only legacy entry points before release",
+    "Payment approval recheck/revocation semantics, privacy deletion and service-role write scope need review",
+    "No executed integration assertions in this turn"
+  ],
+  "productionModified": false
+}
