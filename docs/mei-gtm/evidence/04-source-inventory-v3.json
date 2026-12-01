@@ -1,0 +1,61 @@
+{
+  "stage": "STEP1_SOURCE_INVENTORY_V3",
+  "status": "PASS_SCOPED_DEPLOYMENT_RECORDS_AND_GOVERNANCE_INVENTORY",
+  "date": "2026-12-01",
+  "priorEvidence": [
+    "02-source-inventory-v1.json",
+    "03-source-inventory-v2.json"
+  ],
+  "backend": {
+    "service": "syntropix-backend",
+    "serviceId": "srv-dacg9najnfac73cfdi6g",
+    "deploymentId": "dep-dbttntqfngtc73a74ul0",
+    "status": "live",
+    "commit": "9d03590d0409ec05044f03f4445801493d980b08",
+    "finishedAt": "2026-11-17T04:46:20.355792Z",
+    "matchesPinnedSource": true,
+    "plan": "free"
+  },
+  "frontend": {
+    "commit": "8d4af3877c3d90ba75d4464e0eb181776ee33763",
+    "workflowRuns": [
+      39941758405,
+      39941757736,
+      39941758694,
+      39941758423
+    ],
+    "allSuccess": true,
+    "customDomainByteEquivalence": "UNVERIFIED; public retrieval inaccessible; verify at runtime baseline step 9 and final acceptance"
+  },
+  "governance": {
+    "queryMethod": "Read-only SELECT on non-staging project, product-filtered, no personal records",
+    "product": "managerial-effectiveness",
+    "version": "v1",
+    "use": "U2",
+    "maturity": "E1",
+    "aiClass": "A0",
+    "lifecycle": "evidence_build",
+    "legal": "not_required",
+    "claimsCount": 0,
+    "releaseReviewsCount": 0,
+    "evidence": {
+      "AE": "required",
+      "CE": "in_progress",
+      "CRE": "planned",
+      "CTE": "in_progress",
+      "DE": "planned",
+      "FE": "planned",
+      "GE": "planned",
+      "HE": "planned",
+      "IE": "required",
+      "RE": "planned",
+      "RP": "planned",
+      "SE": "planned",
+      "UE": "in_progress"
+    },
+    "releaseClearance": "NOT RECORDED; gate G9 HOLD; reconcile AI classification and claims at steps 6/14/26; no promotion of evidence without support"
+  },
+  "decision": "Step 1 source/deployment record inventory complete scoped; no live byte equivalence or functional acceptance claimed. Remaining live browser verification belongs to existing step 9; governance approval belongs to step 26. No new gate or scope. Proceed step 3 with preserved extraction.",
+  "productionModified": false,
+  "mainModified": false
+}
