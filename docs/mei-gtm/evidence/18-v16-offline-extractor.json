@@ -1,0 +1,35 @@
+{
+  "stage": "MEI_V16_2_OFFLINE_EXTRACTOR",
+  "operatorReceipt": {
+    "stage": "MEI_V16_1_REAL_AUTHENTICATED_RUNTIME",
+    "source": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+    "checks": {
+      "PREREQ_DOCKER": true,
+      "PREREQ_GIT": true,
+      "PREREQ_NODE": true,
+      "PREREQ_NPM": true,
+      "PREREQ_PDF_EXTRACTOR": false
+    },
+    "pdf_extractor": null,
+    "result": "HOLD",
+    "error": "PREREQ_PDF_EXTRACTOR",
+    "production_modified": false
+  },
+  "correction": {
+    "runner": "MEI_V16_2_Offline_Runtime.py",
+    "sha256": "58caecb4db019272c97e32b5d6750a488914e3b7ad3726b344df2e94f3f51491",
+    "preservedRunnerSha256": "48ae03162ae7edf42274b820a0a9a614c6e04dd549484bacd38ae8448d8e7817",
+    "dependencies": [
+      "pypdf 5.9.0",
+      "typing_extensions 4.16.0"
+    ],
+    "minimumPython": "3.9",
+    "pythonCompile": "PASS",
+    "bundleIntegrity": "PASS",
+    "actualFixturePDFExtraction": "PASS overall and all ten dimension scores",
+    "method": "Executed wrapper --extractor-self-test locally against ReportLab-generated synthetic score PDF; first wrapper probe syntax error corrected and final wrapper verified. Original V16.1 runner embedded byte-for-byte; no installs or registry requests for extractor.",
+    "actualMacRuntime": "NOT_EXECUTED",
+    "applicationSourceChanged": false
+  },
+  "remaining": "Operator V16.2 execution; actual JWT/HTTP/PDF and other runtime prerequisites not certified"
+}
