@@ -1,0 +1,27 @@
+{
+  "stage": "STEP7_BACKEND_SCORER_V1",
+  "status": "PASS_SCOPED_FUNCTION_ONLY",
+  "backendBase": "9d03590d0409ec05044f03f4445801493d980b08",
+  "backendBranch": "mei/controlled-gtm-20261203",
+  "backendScorerCommit": "041c3594befaec0bbc8728bfc595f9e0a994547a",
+  "backendScorerBlob": "b9bc5709e0f941dc929c90e39029c89bd6212a1d",
+  "backendTestCommit": "17c497b24ba77944a9c5435c3e5172f5f9ab109d",
+  "assertions": 607,
+  "profiles": 600,
+  "malformedRejected": 7,
+  "tamperRejected": 3,
+  "method": "Functions executed in isolated JS before serialization into committed module; Node regression file saved, not executed under Node. No route integration or actual PDF test.",
+  "sourceFindings": [
+    "Report submit persists global_score and report_html, not a dedicated dimension score field in the inspected insert.",
+    "PDF and deliver accept score, dimensionScores and reportData from caller; no durable completion binding demonstrated.",
+    "Existing session and enterprise assignment ownership checks must be preserved; authentication alone does not establish paid entitlement.",
+    "Research consent submission is separate; do not persist raw answers merely for delivery."
+  ],
+  "integrationRequirements": [
+    "Read-only schema and entitlement contract review; use completion-specific authenticated ownership and entitlement authorization.",
+    "Recompute from strict transient answers; preserve authoritative overall and dimension scores with instrument version and immutable completion identity.",
+    "PDF/delivery must use authenticated stored result, never caller numeric overrides; preserve legacy paths for other products.",
+    "Ensure retry/idempotency and retention controls; do not deploy until integrated tests pass."
+  ],
+  "productionModified": false
+}
