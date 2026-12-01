@@ -1,0 +1,50 @@
+{
+  "stage": "MEI_V16_3_DIAGNOSTIC_RUNTIME",
+  "operatorReceipt": {
+    "source": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+    "checks": {
+      "PREREQ_DOCKER": true,
+      "PREREQ_GIT": true,
+      "PREREQ_NODE": true,
+      "PREREQ_NPM": true,
+      "PREREQ_PDF_EXTRACTOR": true,
+      "NODE_22_PLUS": true,
+      "PG_IMAGE_PIN": true,
+      "EXACT_COMMIT": true,
+      "BLOB_atomic-completion-candidate.sql": true,
+      "BLOB_meiRoutes.js": true,
+      "BLOB_meiCompletionService.js": true,
+      "BLOB_meiScoring.js": true,
+      "BLOB_routes.js": true,
+      "BLOB_package-lock.json": true,
+      "LOCKFILE_OFFLINE_DEPENDENCIES": true,
+      "PG17_6": true,
+      "SQL_INSTALL": true,
+      "DISPOSABLE_CLEANUP": true,
+      "OTHER_CONTAINER_IDS_UNCHANGED": true
+    },
+    "pdf_extractor": "pypdf",
+    "image_ids": {
+      "postgres": "sha256:00bc86618629af00d2937fdc5a5d63db3ff8450acf52f0636ec813c7f4902929",
+      "gotrue": "sha256:1736a63078f5922b198c4cbe50f80ab9a2d3b54fe8b7b6cfb2e9dc5dbbc12c6b",
+      "postgrest": "sha256:1347d7552b88f17832912c06afbf7c43209af6eeeb60834b04aae12c9bd9d5cc"
+    },
+    "result": "HOLD",
+    "error": "docker failed (exit 1)",
+    "production_modified": false
+  },
+  "diagnosis": "After SQL_INSTALL; exact Docker operation not identifiable because original run helper discarded stderr and stage context. Root cause unconfirmed.",
+  "correction": {
+    "runner": "MEI_V16_3_Diagnostic_Runtime.py",
+    "sha256": "8313ec934491d3937e8466e60a34ef422f446a4f0c11fc2a574abbb33aaa422d",
+    "changes": [
+      "Stage labels; bounded stderr/stdout with generated secret redaction",
+      "Disposable container state and log tails before cleanup",
+      "Register attempted container before docker run to clean partially created containers",
+      "Preserve exact source, bundled extractor and runtime acceptance assertions"
+    ],
+    "localVerification": "Both Python layers compile; actual bundled PDF fixture extraction PASS; Docker runtime not executed",
+    "applicationSourceChanged": false
+  },
+  "remaining": "Operator V16.3; actual GoTrue/PostgREST startup and JWT/HTTP/PDF acceptance pending"
+}
