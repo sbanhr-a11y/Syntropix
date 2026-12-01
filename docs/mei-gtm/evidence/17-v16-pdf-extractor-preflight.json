@@ -1,0 +1,27 @@
+{
+  "stage": "MEI_V16_1_PDF_EXTRACTOR_PREFLIGHT",
+  "operatorReceipt": {
+    "stage": "MEI_V16_REAL_AUTHENTICATED_RUNTIME",
+    "source": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+    "checks": {
+      "PREREQ_DOCKER": true,
+      "PREREQ_GIT": true,
+      "PREREQ_NODE": true,
+      "PREREQ_NPM": true,
+      "PREREQ_PDFTOTEXT": false
+    },
+    "result": "HOLD",
+    "error": "PREREQ_PDFTOTEXT",
+    "production_modified": false
+  },
+  "correction": {
+    "runner": "MEI_V16_1_Real_Authenticated_Runtime.py",
+    "sha256": "48ae03162ae7edf42274b820a0a9a614c6e04dd549484bacd38ae8448d8e7817",
+    "changes": "Existing pdftotext, macOS Swift PDFKit, pypdf or PyPDF2 selection; original PDF parity assertions unchanged. No automatic installs.",
+    "pythonSyntax": "PASS",
+    "localExecution": "HOLD_PREREQ_DOCKER",
+    "macOSFallback": "NOT_EXECUTED",
+    "applicationSourceChanged": false
+  },
+  "remaining": "Operator V16.1 execution; actual JWT/HTTP/PDF not yet tested"
+}
