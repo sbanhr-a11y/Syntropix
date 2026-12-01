@@ -1,0 +1,70 @@
+{
+  "stage": "STEP1_SOURCE_INVENTORY_V1",
+  "status": "PARTIAL",
+  "frontendCommit": "8d4af3877c3d90ba75d4464e0eb181776ee33763",
+  "backendCommit": "9d03590d0409ec05044f03f4445801493d980b08",
+  "method": "Read-only GitHub exact-commit fetch, trace HTML scripts including dynamic loader, runtime endpoints and direct backend route imports. No runtime execution.",
+  "frontend": {
+    "assessment-registry-v3.js": "bd9ae2b8b4537f8da77a00c744fc07faa91ad60d",
+    "assessment-runtime-v3.html": "757159cac543834b9e6b2c6f6c67ef0c38a572d3",
+    "assessment-runtime-v3.js": "37fa2c125089851095293b744b41644944fa9453",
+    "assessment-validation-v2.js": "9d9eef0fa03a54b4742b13cae7c8049ed60594c1",
+    "region-sync-v1.js": "2f10154dabc40a669377269a0bfb239e081a857f",
+    "assessment-test-lab-v1.js": "db964cc96effb89644e319009321af872a7efbd2",
+    "assessment-runtime-v3.css": "d59fa95cff7504e1b1991f043dc3b70fb251715c",
+    "site-v5.css": "7b3e2859bce07fc481c8636b5c0a5cf18ec31430",
+    "premium-ui-v1.css": "e5727756001dffe45a172601dc685fef1d755d13"
+  },
+  "backend": {
+    "server.js": "6db0084fa86ce0c85438724f18ab675f8e9bbeb8",
+    "package.json": "ce1b85897198a4b322887d4f581e4473d5a4b350",
+    "src/modules/reports/routes.js": "0a35d77a73a3a83b7589cac27e322ae121589f57",
+    "src/modules/payments/routes.js": "bfffe62b2764040d3ae720f65d00a97070108b60",
+    "src/modules/ai-coach/routes.js": "b4536acd291eba46540631ae81ee5a7ae434f249",
+    "src/modules/organizations/routes.js": "1c7ff9df4b864acd77b1b70e635548de53660ab4",
+    "src/modules/validation/routes.js": "af4e844a9f182a4bed00fa7ae9db2ecb3aa11e2f",
+    "src/modules/command/testLabRoutes.js": "e2d28d2fd9ea0eeb69547e07d229d5ee098bf2d6",
+    "src/shared/reporting/developmental-report.js": "362c5200b48da160e88d31de5d32c7754ebd724a",
+    "src/shared/reporting/report-design-system.js": "a523ae65fdd0bb03e43fe049ff7c773ad61abe37",
+    "src/shared/security.js": "22f5ff88b556bedb7fb23250c1d1e3f09537adf6",
+    "src/shared/db.js": "d5af97346b05cac4baebf00aff892dc1d2df72e0",
+    "src/shared/email.js": "e4e9479ac9f948742a776a2da38cbe38e23d25c0",
+    "src/shared/commandAuth.js": "62f32c08ebbe6aaf8e13ba35d9f2de7792076401"
+  },
+  "findings": [
+    {
+      "id": "MEI-001",
+      "severity": "release-critical",
+      "evidence": "runtime score uses 7-raw and (avg-1)/5; validation module score uses 6-raw; inspect actual invocation, response controls, persisted research and PDF parity before change",
+      "step": 7
+    },
+    {
+      "id": "MEI-002",
+      "evidence": "runtime loads reports/percentile and backend enables provisional sample percentile; no MEI norms earned",
+      "step": 11
+    },
+    {
+      "id": "MEI-003",
+      "evidence": "HTML PDF save disabled until experience rating",
+      "step": 12
+    },
+    {
+      "id": "MEI-004",
+      "severity": "release-critical for automated India paid flow",
+      "evidence": "payments/upi-submit explicitly creates pending manual review, never grants entitlement; do not autoapprove based on UTR; verify existing alternative or exclude unsupported checkout",
+      "step": 21
+    },
+    {
+      "id": "MEI-005",
+      "evidence": "Test Lab intercepts submit/rating/deliver; not proof of actual persistence or email",
+      "step": 9
+    }
+  ],
+  "remaining": [
+    "Exact live frontend deployment mapping and live backend Render deploy identity; no confirmed workspace selection for scoped Render query yet",
+    "Trace remaining auth and report transitive dependencies and lockfile, confirm mounted routes",
+    "Confirm governance permission for developmental release; later gates"
+  ],
+  "productionModified": false,
+  "mainModified": false
+}
