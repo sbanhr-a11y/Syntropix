@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "frontendCommit": "8d4af3877c3d90ba75d4464e0eb181776ee33763",
+  "registryBlob": "bd9ae2b8b4537f8da77a00c744fc07faa91ad60d",
+  "backendEvidenceCommit": "9d03590d0409ec05044f03f4445801493d980b08",
+  "extractionMethod": "Read pinned registry, select first MEI_ARCHETYPES product questions array (core, not 200-item ELI); parse id, dim, JSON string, rev.",
+  "assertions": {
+    "count": 50,
+    "uniqueIds": 50,
+    "dimensions": {
+      "SPRI": 5,
+      "EXAC": 5,
+      "PDCO": 5,
+      "TPSC": 5,
+      "CFNA": 5,
+      "VABI": 5,
+      "INSP": 5,
+      "SNBU": 5,
+      "ORUI": 5,
+      "CDQL": 5
+    },
+    "reverseIds": [
+      3,
+      15,
+      23
+    ]
+  },
+  "items": [
+    {
+      "id": 2,
+      "dim": "SPRI",
+      "text": "When everything on my plate feels urgent, I can still identify the one or two things that genuinely matter most.",
+      "rev": false
+    },
+    {
+      "id": 3,
+      "dim": "SPRI",
+      "text": "I say yes to requests that feel urgent even when they don't actually move a real outcome forward.",
+      "rev": true
+    },
+    {
+      "id": 10,
+      "dim": "SPRI",
+      "text": "I can distinguish between a task that feels urgent because someone asked twice and one that's genuinely time-sensitive.",
+      "rev": false
+    },
+    {
+      "id": 12,
+      "dim": "SPRI",
+      "text": "I protect time for important work even when nothing is forcing me to.",
+      "rev": false
+    },
+    {
+      "id": 15,
+      "dim": "SPRI",
+      "text": "I find it hard to say no, even to requests I know aren't the best use of my time.",
+      "rev": true
+    },
+    {
+      "id": 22,
+      "dim": "EXAC",
+      "text": "When I commit to something, I follow through on the exact terms I committed to.",
+      "rev": false
+    },
+    {
+      "id": 23,
+      "dim": "EXAC",
+      "text": "I notice I sometimes let a soft deadline become an unofficially later one without addressing it directly.",
+      "rev": true
+    },
+    {
+      "id": 26,
+      "dim": "EXAC",
+      "text": "I set a clear definition of 'done' before work begins, so there's no ambiguity later.",
+      "rev": false
+    },
+    {
+      "id": 28,
+      "dim": "EXAC",
+      "text": "I have a direct conversation the moment I notice a deadline is at risk, rather than waiting to see what happens.",
+      "rev": false
+    },
+    {
+      "id": 34,
+      "dim": "EXAC",
+      "text": "I can name, right now, every open commitment my team currently owes me.",
+      "rev": false
+    },
+    {
+      "id": 42,
+      "dim": "PDCO",
+      "text": "I can name a specific growth edge for each person on my team right now.",
+      "rev": false
+    },
+    {
+      "id": 44,
+      "dim": "PDCO",
+      "text": "I've given someone a stretch assignment specifically chosen to build a skill they didn't have yet.",
+      "rev": false
+    },
+    {
+      "id": 48,
+      "dim": "PDCO",
+      "text": "I actively work a specific growth area with a team member over weeks, not just mention it once.",
+      "rev": false
+    },
+    {
+      "id": 50,
+      "dim": "PDCO",
+      "text": "I can point to a specific way I've directly contributed to someone's growth this year.",
+      "rev": false
+    },
+    {
+      "id": 60,
+      "dim": "PDCO",
+      "text": "I know what each person on my team is trying to grow toward in their career.",
+      "rev": false
+    },
+    {
+      "id": 62,
+      "dim": "TPSC",
+      "text": "I respond to a team member admitting a mistake with curiosity about what happened, not visible irritation.",
+      "rev": false
+    },
+    {
+      "id": 64,
+      "dim": "TPSC",
+      "text": "I'm predictable enough in mood and expectations that my team doesn't have to manage around my temperament.",
+      "rev": false
+    },
+    {
+      "id": 68,
+      "dim": "TPSC",
+      "text": "When I invite disagreement on my own idea, I genuinely don't penalize someone who takes me up on it.",
+      "rev": false
+    },
+    {
+      "id": 74,
+      "dim": "TPSC",
+      "text": "I'm consistent in how I treat people regardless of my own mood that day.",
+      "rev": false
+    },
+    {
+      "id": 80,
+      "dim": "TPSC",
+      "text": "My team offers me unsolicited concerns and ideas regularly, not just when directly asked.",
+      "rev": false
+    },
+    {
+      "id": 82,
+      "dim": "CFNA",
+      "text": "I can deliver a genuinely hard piece of feedback clearly, without it becoming vague or watered down.",
+      "rev": false
+    },
+    {
+      "id": 84,
+      "dim": "CFNA",
+      "text": "I address a real conflict between team members directly rather than hoping it resolves on its own.",
+      "rev": false
+    },
+    {
+      "id": 86,
+      "dim": "CFNA",
+      "text": "I take the time to understand what's actually driving a conflict before proposing a fix.",
+      "rev": false
+    },
+    {
+      "id": 90,
+      "dim": "CFNA",
+      "text": "I follow up after a hard conversation to confirm the actual issue is resolved, not just quieted.",
+      "rev": false
+    },
+    {
+      "id": 98,
+      "dim": "CFNA",
+      "text": "I state feedback plainly rather than relying on the other person to infer what I mean.",
+      "rev": false
+    },
+    {
+      "id": 102,
+      "dim": "VABI",
+      "text": "I explain a strategic change in terms of what it specifically means for one person's actual work.",
+      "rev": false
+    },
+    {
+      "id": 104,
+      "dim": "VABI",
+      "text": "I revisit and re-explain the reasoning behind a direction more than once, not just at the initial announcement.",
+      "rev": false
+    },
+    {
+      "id": 106,
+      "dim": "VABI",
+      "text": "I can connect an abstract company goal to a specific thing someone on my team will actually do differently.",
+      "rev": false
+    },
+    {
+      "id": 110,
+      "dim": "VABI",
+      "text": "I've seen my team genuinely rally around a direction I set, not just comply with it.",
+      "rev": false
+    },
+    {
+      "id": 118,
+      "dim": "VABI",
+      "text": "I check for understanding after explaining a new direction, rather than assuming it landed.",
+      "rev": false
+    },
+    {
+      "id": 122,
+      "dim": "INSP",
+      "text": "I distinguish publicly between a good decision that had a bad outcome and an actual mistake.",
+      "rev": false
+    },
+    {
+      "id": 124,
+      "dim": "INSP",
+      "text": "I actively sponsor a team member's idea even when it carries real risk of not working.",
+      "rev": false
+    },
+    {
+      "id": 128,
+      "dim": "INSP",
+      "text": "My team has seen me protect someone after a good-faith attempt that didn't pan out.",
+      "rev": false
+    },
+    {
+      "id": 130,
+      "dim": "INSP",
+      "text": "I weigh the cost of a team that stops trying new things as seriously as the cost of one failed attempt.",
+      "rev": false
+    },
+    {
+      "id": 138,
+      "dim": "INSP",
+      "text": "I evaluate a decision by the quality of the reasoning at the time, not just how it turned out.",
+      "rev": false
+    },
+    {
+      "id": 142,
+      "dim": "SNBU",
+      "text": "I maintain a real, working relationship with a peer in a completely different department.",
+      "rev": false
+    },
+    {
+      "id": 144,
+      "dim": "SNBU",
+      "text": "I can usually find the right person for an unusual problem because I've built relationships before needing them.",
+      "rev": false
+    },
+    {
+      "id": 146,
+      "dim": "SNBU",
+      "text": "I deliberately build relationships with people outside my immediate team before I actually need anything from them.",
+      "rev": false
+    },
+    {
+      "id": 150,
+      "dim": "SNBU",
+      "text": "I have real working relationships that bridge otherwise disconnected parts of the organization.",
+      "rev": false
+    },
+    {
+      "id": 156,
+      "dim": "SNBU",
+      "text": "I'm comfortable reaching out cold to someone I don't know well if there's a genuine reason to connect.",
+      "rev": false
+    },
+    {
+      "id": 162,
+      "dim": "ORUI",
+      "text": "I translate my team's technical constraints into language a non-technical senior stakeholder actually understands.",
+      "rev": false
+    },
+    {
+      "id": 164,
+      "dim": "ORUI",
+      "text": "I proactively flag a resourcing risk to leadership before it becomes urgent.",
+      "rev": false
+    },
+    {
+      "id": 168,
+      "dim": "ORUI",
+      "text": "I can make a compelling case for what my team needs, in terms senior stakeholders actually respond to.",
+      "rev": false
+    },
+    {
+      "id": 172,
+      "dim": "ORUI",
+      "text": "I'm as deliberate about managing upward as I am about managing my own team.",
+      "rev": false
+    },
+    {
+      "id": 176,
+      "dim": "ORUI",
+      "text": "I don't assume good work speaks for itself — I actively make sure it's seen by the right people.",
+      "rev": false
+    },
+    {
+      "id": 182,
+      "dim": "CDQL",
+      "text": "My decision quality holds steady whether it's a routine day or a genuine crisis.",
+      "rev": false
+    },
+    {
+      "id": 184,
+      "dim": "CDQL",
+      "text": "I notice my own judgment narrowing under pressure and deliberately slow down before deciding.",
+      "rev": false
+    },
+    {
+      "id": 186,
+      "dim": "CDQL",
+      "text": "I can identify what actually matters most even when several urgent things hit at the same time.",
+      "rev": false
+    },
+    {
+      "id": 188,
+      "dim": "CDQL",
+      "text": "I seek a second perspective specifically when I notice I'm deciding under real stress.",
+      "rev": false
+    },
+    {
+      "id": 198,
+      "dim": "CDQL",
+      "text": "I communicate just as clearly under pressure as I do on a calm day.",
+      "rev": false
+    }
+  ]
+}
