@@ -1,0 +1,59 @@
+{
+  "stage": "MEI_V17_FRONTEND_INTEGRATION",
+  "status": "PASS_SCOPED_SOURCE_LOGIC_BROWSER_PENDING",
+  "frontendCommit": "27124cf0b7351d52c0483d7b66b6f701873ecf71",
+  "frontendBlob": "20eacaaa8fc5a107a01483aa0d5a2be2f5772c88",
+  "backendCommitUnchanged": "34279b4a6cc1c15d591daeef889d0f957f4256ce",
+  "implemented": [
+    "verified JWT and confirmed email only; reuse SDK client",
+    "reserve through authoritative MEI API; completion ID and subject-bound sessionStorage draft",
+    "server completion then GET stored result; compare local and stored scores",
+    "completion-specific PDF GET; no rating gate",
+    "suppress population percentile and legacy result/validation writes",
+    "disable new checkout, corporate redemption, Test Lab bypass and interactive coach until verified",
+    "retry after failure; restore same reservation or completed report; clear stale account views on detected auth changes"
+  ],
+  "sourceTests": {
+    "method": "Fetch exact GitHub source blob; V8 new Function parses entire runtime; extract exact getSession, meiRequest, meiStored, persist functions with injected controlled dependencies. Execute 13 focused assertions; no real browser/server invoked by those tests.",
+    "checks": {
+      "stored_score_parity": true,
+      "wrong_completion_denied": true,
+      "wrong_version_denied": true,
+      "incomplete_denied": true,
+      "missing_dimension_denied": true,
+      "invalid_dimension_denied": true,
+      "overall_tamper_denied": true,
+      "complete_bearer_and_body": true,
+      "pdf_completion_only": true,
+      "subject_mismatch_no_network": true,
+      "draft_scoped_no_token_or_profile": true,
+      "verified_subject_over_legacy": true,
+      "unconfirmed_denied": true
+    },
+    "passed": 13,
+    "failed": 0,
+    "canonicalItems": 50,
+    "reverseIds": [
+      3,
+      15,
+      23
+    ]
+  },
+  "runner": {
+    "file": "MEI_V17_Browser_Integration_Runtime.py",
+    "sha256": "8eb2067957c28bf2c907ac92d978abd4689f1adef166aeb1175d98f5b37d85f8",
+    "archive": "MEI_V17_Browser_Integration_Runtime.zip",
+    "archiveSha256": "e1052382cd602633f2b18ac8d29ac01900f7b79f086ff787b6432190bde34cf8",
+    "verification": "Python wrapper and inner compile, Node browser harness syntax, ZIP integrity, actual bundled PDF extractor fixture PASS. Local Chromium DevTools connection succeeded but loopback navigation blocked by administrator (net::ERR_BLOCKED_BY_ADMINISTRATOR); no actual browser acceptance. Docker unavailable here.",
+    "method": "Reuse proven V16.4 private relay and exact backend in fresh synthetic stack; pin both repos and nine frontend assets; local actual Chrome, genuine GoTrue sessions, real reports router, seeded approved entitlement recovery fixture, offline cached Supabase SDK 2.114.0 rather than hosted CDN SDK; lost completion acknowledgment fault injection; browser reload, 50 real response controls, nonuniform dimension parity, PDF downloaded/extracted, account-switch denial and one completion/report row.",
+    "actualBrowser": "NOT_EXECUTED_END_TO_END"
+  },
+  "limitations": [
+    "Browser fixture replaces remote CDN script tags locally and uses synthetic approved-purchase recovery fixture, not payment integration",
+    "No hosted browser or full production schema/server acceptance",
+    "SessionStorage includes transient responses; retention/lifecycle and privacy review remain open",
+    "Commercial access and AI coach disabled; premium report not implemented",
+    "All nine release gates remain open"
+  ],
+  "productionModified": false
+}
