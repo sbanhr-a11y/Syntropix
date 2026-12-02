@@ -1,0 +1,32 @@
+{
+  "stage": "MEI_V18_2_PREMIUM_RENDERER_SUCCESSOR",
+  "backendCommit": "e62fe1a511e85a79c20541b24541926e4de315fc",
+  "frontendCommit": "db526a5a8d02ebdc8977011845dbab7ac99bfe41",
+  "blobs": {
+    "model": "b3ac30c98673330a095562f902cf1f910bc93f01",
+    "design": "a523ae65fdd0bb03e43fe049ff7c773ad61abe37",
+    "pdf": "0665ece4c31c75200809ffbce21bc6ac289d002f",
+    "runtime": "6cb66342cde9ce29a9a5cf5ebd8135630a513670",
+    "css": "b90b9d42048b50440f886342f26b199f56c0bc44"
+  },
+  "tests": {
+    "method": "Fetched exact committed sources, parsed JS, executed report model and existing narrative/action-plan validators in JS isolate. 26 uniform profiles across 0–100 in steps of 4; two explicit tied-extreme profiles; remaining 972 formula-generated profiles (not claimed unique). Asserted scores, version, individualized fields, insight, worksheet, contracts, tie handling and progression.",
+    "passed": 1000,
+    "failed": 0,
+    "scope": "Model logic only; no actual PDFKit/browser rendering."
+  },
+  "runner": {
+    "archive": "MEI_V18_2_Premium_Renderer_Runtime.zip",
+    "archiveSHA256": "57b34aeedd0ca6ef01cad34511a8b2507668d7ace4b812abc41b87f846b1536a",
+    "scriptSHA256": "d82ab0b349aa1b6fe7f845f4957b3d249242719c5f1888585ad8679b3a6ece77",
+    "method": "Adapted actual V18.1 archive; updated source pins; retained SQL explicit input, private relay, lost-ack recovery and real JWT checks; added navigation, worksheet/metadata, top-download, personalized insight and three-viewport full-page screenshots.",
+    "localChecks": "Python compile (wrapper and inner), Node harness syntax, bundled PDF extraction fixture, ZIP integrity and byte equality PASS",
+    "actualMac": "PENDING"
+  },
+  "limitations": [
+    "Actual PDFKit pagination and full-page screenshot capture not verified here",
+    "Synthetic schema and payment-recovery fixture; cached SDK instead of hosted CDN",
+    "Remaining intake/marketing claims, identity lifecycle, full server/schema, commercial and formal governance gates open"
+  ],
+  "productionModified": false
+}
