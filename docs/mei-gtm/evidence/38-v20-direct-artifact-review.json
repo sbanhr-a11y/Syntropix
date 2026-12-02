@@ -1,0 +1,50 @@
+{
+  "stage": "V20_DIRECT_ARTIFACT_REVIEW",
+  "status": "PASS_SCOPED_WITH_MINOR_UI_FOLLOWUP",
+  "source": "6a49e874f97eae336d12af30413ab15a870031ce",
+  "frontend": "6d6b74dbcee1943e4d3c0c8d4fc257f416bb4bc5",
+  "archive": "MEI_V20_Acceptance_Evidence.zip",
+  "zipCrc": "PASS",
+  "checks": {
+    "passed": 220,
+    "total": 220
+  },
+  "containerComparison": {
+    "before": 76,
+    "after": 76,
+    "added": 0,
+    "removed": 0,
+    "changedNameImageState": 0,
+    "residualOwned": 0,
+    "owned": 3,
+    "retainedEvents": 250,
+    "eventRetrievalFailed": false,
+    "networkVolume": "receipt PASS; raw inventories not supplied",
+    "historicalV19": "unresolved"
+  },
+  "pdf": {
+    "sha256": "4473cb03f6c65ef6dd74c23a3084404ee4d46ba10c6e2b8a37f300d0667e9271",
+    "pages": 11,
+    "renderedAll": true,
+    "review": "page overview inspected; no obvious overlap or clipping; developmental boundaries visible"
+  },
+  "screenshots": {
+    "inspected": [
+      "desktop.png",
+      "tablet.png",
+      "mobile.png",
+      "mobile-segment-guide.png",
+      "mobile-segment-progress.png",
+      "coach-mobile.png"
+    ],
+    "findings": [
+      "six-section navigation visible",
+      "guide and progress headings below fixed header",
+      "enrollment button persists in report header and consumes mobile space",
+      "coach result capture preceding status partially obscured"
+    ],
+    "fullPageCapturesNotInspected": true
+  },
+  "remaining": "V21 uncovered lifecycle, retention, payment subject binding, full server/schema/ACL/hosted parity; no blanket V20 rerun",
+  "productionModified": false
+}
