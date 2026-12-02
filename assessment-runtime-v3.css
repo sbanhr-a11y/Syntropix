@@ -161,3 +161,7 @@ body.mei-report-mode #region{display:none}
 /* MEI V20: keep section headings clear of the fixed site header. */
 #mei-premium-report section[id]{scroll-margin-top:96px}
 #mei-premium-report #mei-guide-result{scroll-margin-top:96px}
+
+/* V21: report-mode only; enrollment belongs to the intake journey. */
+body.mei-report-mode #mei-enroll{display:none!important}
+body.mei-report-mode #mei-premium-report #mei-guide-status{scroll-margin-top:96px}
