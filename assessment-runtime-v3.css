@@ -157,3 +157,7 @@ body.mei-report-mode #region{display:none}
 #mei-premium-report #mei-guide-result li{margin-bottom:10px}
 #mei-premium-report #mei-guide-status{font-size:13px}
 @media(max-width:650px){#mei-premium-report .mei-guide-controls button{width:100%;justify-self:stretch}}
+
+/* MEI V20: keep section headings clear of the fixed site header. */
+#mei-premium-report section[id]{scroll-margin-top:96px}
+#mei-premium-report #mei-guide-result{scroll-margin-top:96px}
