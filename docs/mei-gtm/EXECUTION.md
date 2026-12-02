@@ -17,12 +17,12 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 8. Execute deterministic scoring tests — PASS_SCOPED frontend pure function and actual backend Node v22.16.0 exact-blob regression 2/2, 600 profiles; evidence/13-runtime-verification.json commit 3af42fbba79df8a71d637906791d6f8001280414. Frontend Node replay and integrated G2 remain open.
 9. Establish runtime/report baseline — PASS_SCOPED: actual Chrome questionnaire, lost acknowledgment recovery, stored score parity and downloaded PDF parity accepted under V17.1 synthetic fixture. Actual PDF visual artifact not inspected, hosted/custom-domain and full schema/server parity remain open at Steps 10,16,24–26.
 10. Review actual report — PASS_SCOPED review completed: actual 11-page PDF fingerprint matches operator receipt; all pages rendered and inspected, desktop/mobile top viewports reviewed. Premium quality CHANGES_REQUIRED, evidence/28-v18-actual-visual-review.json commit 13639f7dd7fe650abbf4d517f86d51353ccc8cce. Remediation tracked in Steps 11–13 and 16.
-11. Correct interpretation language — PARTIAL: V18.2 individualized and cross-dimension hypotheses committed, exact-source 1000/1000 synthetic profile checks PASS; actual report acceptance and remaining intake/marketing claims pending.
-12. Upgrade report UI/UX — PARTIAL: V18.2 compact overview, navigation, prominent PDF download, worksheet and responsive styling committed; actual rendering and visual QA pending.
-13. Verify personalized development plan — historical PASS_SCOPED at V18.1; V18.2 1000/1000 source-model profile checks PASS including plan progression and worksheet; actual successor render pending.
+11. Correct interpretation language — PARTIAL: V18.2 1000/1000 model checks and actual integrated personalized insight acceptance PASS_SCOPED; direct report copy and remaining intake/marketing claims review pending.
+12. Upgrade report UI/UX — PARTIAL: V18.2 actual browser/PDF, section navigation, top download, worksheet and desktop/tablet/mobile overflow checks PASS_SCOPED; direct visual inspection pending.
+13. Verify personalized development plan — PASS_SCOPED at V18.2 pins: 1000 model profile executions and actual premium capability/plan/worksheet acceptance; no empirical efficacy established.
 14. Verify AI and fallback — OPEN.
-15. Synthetic profile tests — PARTIAL: V18.2 exact-model 1000/1000 PASS_SCOPED (not all unique), integrated rendering and future coach/fallback profile tests pending.
-16. PDF and mobile tests — PARTIAL: V18.1 scoped functional evidence retained; V18.2 actual PDF and desktop/tablet/mobile full-page acceptance runner prepared, operator execution pending.
+15. Synthetic profile tests — PARTIAL: V18.2 exact model 1000/1000 and one integrated synthetic profile accepted; coach/fallback profile tests pending.
+16. PDF and mobile tests — PARTIAL: V18.2 actual PDF content/page count/score parity, desktop/tablet/mobile overflow and six screenshot captures PASS_SCOPED; direct visual inspection pending.
 17. Privacy/auth/recovery — OPEN.
 18. Landing page — OPEN.
 19. Functional automated demo — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-V18.1 96/96 scoped functional PASS retained. V18.2 four-file successor committed, exact report model 1000/1000 profile checks PASS_SCOPED, adapted V18.1 runner compilation/Node syntax/PDF fixture/ZIP PASS. Evidence/29-v18-2-premium-successor.json commit 7689e149e631f85da074a9167b2e843bb0d66637. Next execute V18.2 once; inspect actual PDF and three viewport plus full-page screenshots. 11/27 historical scoped steps (40.7%), Steps 11,12,15,16 partial; all release gates OPEN. No production deployment.
+V18.2 106/106 operator runtime checks PASS_SCOPED; evidence/30-v18-2-runtime-acceptance.json commit 6bb4b4af0bb20cf7f3f4bd8d762f821e80e7153a. Historical V18.1 retained. Initial relay readiness warning recovered; no standalone rerun. Steps 1–10 and 13 accepted scoped (11/27, 40.7%); Steps 11,12,15,16 partial. Next review exact retained PDF and six screenshots, then V19 coaching/fallback. All nine release gates OPEN; no production deployment.
