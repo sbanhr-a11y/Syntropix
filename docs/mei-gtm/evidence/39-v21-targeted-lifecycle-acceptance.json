@@ -1,0 +1,55 @@
+{
+  "stage": "MEI_V21_TARGETED_LIFECYCLE_RUNTIME",
+  "result": "PASS_SCOPED_V21_LIFECYCLE",
+  "source": "6a49e874f97eae336d12af30413ab15a870031ce",
+  "operatorReceipt": "2026-12-02 pasted terminal output",
+  "checks": {
+    "ACKNOWLEDGEMENT_FIXTURE": true,
+    "EXPIRED_FIXTURE": true,
+    "EXPIRED_COMPLETION_DENIED": true,
+    "EXPIRED_CROSS_OWNER_DENIED": true,
+    "EXPIRED_RECOVERY_SUCCEEDS": true,
+    "RECOVERY_RENEWS_EXPIRY": true,
+    "ACTIVE_RECOVERY_NO_EXTENSION": true,
+    "RECOVERY_SINGLE_CONSUMED_AUTHORIZATION": true,
+    "CONCURRENT_EXPIRED_FIXTURE": true,
+    "CONCURRENT_RECOVERY_SAME_ID": true,
+    "CONCURRENT_RECOVERY_SINGLE_ROW": true,
+    "CONCURRENT_RECOVERY_COMPLETION_SUCCESS": true,
+    "CONCURRENT_COMPLETION_SINGLE_REPORT": true,
+    "REVOKED_INITIAL_COMPLETION_DENIED": true,
+    "REVOKED_COMPLETION_ATOMIC_ROLLBACK": true,
+    "REVOKED_EXPIRED_FIXTURE": true,
+    "REVOKED_RECOVERY_DENIED": true,
+    "REVOKED_RESERVE_DENIED": true,
+    "OTHER_SUBJECT_COMPLETION_DENIED": true,
+    "OTHER_SUBJECT_REPORT_DENIED": true,
+    "OWNER_REPORT_AVAILABLE": true,
+    "FINAL_REPORT_COUNT": true,
+    "FINANCIAL_RECORDS_PRESERVED": true
+  },
+  "fixtureReservations": [
+    "5192c5f4",
+    "038b517f",
+    "ad94b219"
+  ],
+  "preservation": {
+    "disposableCleanup": true,
+    "otherContainerIdsUnchanged": true,
+    "detailedDocker": true,
+    "networkVolume": true,
+    "rawEvidenceNotInspected": true
+  },
+  "evidenceDir": "/Users/apple/Downloads/MEI_V21_Evidence_mei-v21-b501950e66",
+  "scope": "Reduced synthetic schema; real GoTrue, PostgREST and Express reports router; synthetic approved UPI fixtures; no browser, hosted, actual payment or production schema acceptance",
+  "remaining": [
+    "in-flight browser identity changes",
+    "browser erasure",
+    "versioned notice content and retention",
+    "legacy API bypass coverage",
+    "payment subject binding",
+    "production schema and ACL parity",
+    "V21 UI visual verification"
+  ],
+  "productionModified": false
+}
