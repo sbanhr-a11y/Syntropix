@@ -1,0 +1,25 @@
+{
+  "stage": "V19_1_RUNNER_READINESS_CORRECTION",
+  "backend": "3fe436f57e8285e26321e0eac1fee55f11c24533",
+  "frontend": "69a2c46eff22eb65288f0919fa1a668460ec4b14",
+  "operatorReceipt": {
+    "result": "HOLD",
+    "failedStage": "START_POSTGRES",
+    "error": "Unix socket missing during PostgreSQL initialization restart",
+    "temporaryReady": "2026-12-02T05:31:58.476Z",
+    "temporaryStopped": "2026-12-02T05:31:58.757Z",
+    "permanentReady": "2026-12-02T05:31:58.885Z",
+    "cleanup": true,
+    "otherContainerIdsUnchanged": true
+  },
+  "rootCause": "Exact runner inspected: socket pg_isready could accept temporary initialization server. Logs consistent with transition race.",
+  "correction": "Require permanent TCP SQL at 127.0.0.1, three consecutive successful SELECT 1 probes, bounded readiness deadline; all application pins unchanged.",
+  "runner": {
+    "archive": "MEI_V19_1_Guided_Coach_Runtime.zip",
+    "sha256": "99c590b56f5ca03077419aa9b24efed0bab3478c4974e8dc5b7148b2d4c4f6d0",
+    "scriptSHA256": "d670907f02360f57e846b7ec517bdeba42e23bda9ba77a086b46a41862ab81ec",
+    "localChecks": "Original payload hash, targeted replacement, inner/wrapper compilation, archive CRC, new payload integrity and extractor fixture PASS",
+    "runtime": "PENDING"
+  },
+  "productionModified": false
+}
