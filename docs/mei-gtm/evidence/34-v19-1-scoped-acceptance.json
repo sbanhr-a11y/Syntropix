@@ -1,0 +1,21 @@
+{
+  "stage": "V19_1_SCOPED_ACCEPTANCE",
+  "backend": "3fe436f57e8285e26321e0eac1fee55f11c24533",
+  "frontend": "69a2c46eff22eb65288f0919fa1a668460ec4b14",
+  "operatorResult": "HOLD",
+  "functional": {
+    "coachApi": "51/51",
+    "browserTopics": "6/6",
+    "denial": "7/7",
+    "uniqueDom": true,
+    "cleanup": true
+  },
+  "pdf": {
+    "sha256": "ebf91c19fce78524d2e6768f2c88d7072b75286c6f0231140b2e345bf0814ca4",
+    "pages": 11
+  },
+  "visual": "Prior direct review accepted scoped guide; add navigation and fixed-header offsets. Full-page mobile capture anomaly remains, unique DOM and segmented captures passed.",
+  "preservation": "OTHER_CONTAINER_IDS_UNCHANGED=false; later inventory shows no residual V19 containers; event output empty, original before inventory unavailable. Historical discrepancy unresolved.",
+  "decision": "Freeze deterministic coaching scope; no generative provider acceptance; no standalone rerun. Carry preservation and in-flight identity testing into V20.",
+  "productionModified": false
+}
