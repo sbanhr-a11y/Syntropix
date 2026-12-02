@@ -1,0 +1,13 @@
+{
+  "stage": "MEI_V18_2_DIRECT_ARTIFACT_REVIEW",
+  "source": "e62fe1a511e85a79c20541b24541926e4de315fc",
+  "frontend_source": "db526a5a8d02ebdc8977011845dbab7ac99bfe41",
+  "pdf_sha256": "fe8dd4f4a3e1cfa851013e7c7d17a54dede4a46ce33fd83b12c2feb3cf578ef1",
+  "decision": "Prior direct artifact review accepted core design scoped; mobile full-page apparent repetition requires verification. No production release clearance.",
+  "remaining": [
+    "Replace frequency inference with higher configured score language",
+    "Improve generic practice label and coaching specificity",
+    "Verify single report root, section IDs and segmented mobile captures"
+  ],
+  "productionModified": false
+}
