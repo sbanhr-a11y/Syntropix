@@ -20,8 +20,8 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 11. Correct interpretation language — PARTIAL: V18.2 1000/1000 model checks and actual integrated personalized insight acceptance PASS_SCOPED; direct report copy and remaining intake/marketing claims review pending.
 12. Upgrade report UI/UX — PASS_SCOPED: V18.2 actual runtime and direct artifact review support core MVP design; mobile capture anomaly tracked in Step 16.
 13. Verify personalized development plan — PASS_SCOPED at V18.2 pins: 1000 model profile executions and actual premium capability/plan/worksheet acceptance; no empirical efficacy established.
-14. Verify AI and fallback — PARTIAL: deterministic-only V19 coaching implemented; 51000/51000 model cases, 12 invalid requests, 8 mocked route checks passed; real-JWT browser acceptance pending. No generative provider enabled or assessed for cost.
-15. Synthetic profile tests — PARTIAL: V18.2 model 1000/1000 and V19 coaching 51000/51000 case executions (not unique profiles), runtime acceptance pending.
+14. Verify AI and fallback — PASS_SCOPED deterministic-only: real JWT 51 combinations, six browser topics, seven denial checks; direct visual review accepted. External generative AI not enabled or accepted.
+15. Synthetic profile tests — PASS_SCOPED: V18.2 1000 model executions, V19 51000 coaching cases, real authenticated synthetic runtime.
 16. PDF and mobile tests — PARTIAL: V18.2 actual PDF content/page count/score parity, desktop/tablet/mobile overflow and six screenshot captures PASS_SCOPED; direct visual inspection pending.
 17. Privacy/auth/recovery — OPEN.
 18. Landing page — OPEN.
@@ -38,6 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-V19 deterministic coach exact application commits and consolidated acceptance runner recorded in evidence/32-v19-coaching-source-and-runner.json commit 3b2147e30e6963656344188ff4bb8ccf48d1d920. Local runner compilation, JS syntax, archive and extractor checks PASS. Execute runner once, review actual coaching and mobile segments. No live provider enabled; in-flight identity race, hosted/payment/full schema and governance remain open. Historical V18.2 106/106 retained. Steps 1–10,12,13 accepted scoped (12/27,44.4%); Steps 11,14,15,16 partial. All nine gates OPEN. No production deployment.
-
-V19 operator runtime HOLD at START_POSTGRES; cleanup and existing container IDs PASS. V19.1 runner-only permanent TCP SQL readiness correction prepared and locally verified; exact application pins unchanged. Evidence/33-v19-1-postgres-readiness.json commit c2b2256d0b91e9a601679d485199e7c517ee6e85. Next execute V19.1 once. No coaching runtime acceptance claimed; charter remains 12/27 (44.4%), all release gates open.
+V19.1 scoped functional and visual acceptance frozen; evidence/34-v19-1-scoped-acceptance.json commit 5c41a630e5848a9a6df2bacadd63b5ce69eebdbd. Overall operator HOLD remains because historical container ID discrepancy unresolved. Steps 1–10,12–15 scoped accepted (14/27,51.9%); Steps 11,16 partial. V20 Step 17 identity, privacy, recovery, navigation and preservation evidence. No production deployment; all nine gates OPEN.
