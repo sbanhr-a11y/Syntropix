@@ -1,0 +1,34 @@
+{
+  "stage": "V20_SCOPED_SUCCESSOR_ASSEMBLY",
+  "status": "PACKAGE_STATIC_PASS_RUNTIME_PENDING",
+  "preflight": {
+    "operatorReported": "PASS",
+    "docker": "29.5.2",
+    "context": "colima",
+    "node": "v24.20.0",
+    "containers": 76,
+    "inventorySha256": "65a6c07473a6635ba3d5b250f679cfacec2aee7f7f3261d2ce5551c0425bba41"
+  },
+  "originalArchiveSha256": "99c590b56f5ca03077419aa9b24efed0bab3478c4974e8dc5b7148b2d4c4f6d0",
+  "successor": {
+    "file": "MEI_V20_Scoped_Successor_Runtime.py",
+    "sha256": "7f2c061275312f0d991c0c7774df79b968cb08be48b2a84699c2ec05a236055f",
+    "backend": "6a49e874f97eae336d12af30413ab15a870031ce",
+    "frontend": "6d6b74dbcee1943e4d3c0c8d4fc257f416bb4bc5",
+    "staticChecks": [
+      "Python compile",
+      "node --check browser harness",
+      "offline bundle fingerprint",
+      "bundled PDF extraction self-test"
+    ]
+  },
+  "limitations": [
+    "No actual runtime executed in current session",
+    "Reduced synthetic schema with fixture service-role assessment_data DELETE grant; no production ACL proof",
+    "No automated retention policy or browser erasure control",
+    "Expired/concurrent recovery and approval revocation distinct runtime tests not included in this version",
+    "No full server/payment or production parity; actual browser identity switch is reload-based, not exhaustive in-flight race acceptance",
+    "Docker retained event window not complete historical proof"
+  ],
+  "productionModified": false
+}
