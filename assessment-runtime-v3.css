@@ -122,3 +122,25 @@
 #mei-premium-report .mei-card{border:1px solid #dbe5d8;background:#fff;border-radius:12px;padding:18px;min-width:0}
 #mei-premium-report .mei-phase{margin-top:28px}
 @media(max-width:650px){#mei-premium-report .mei-grid{grid-template-columns:minmax(0,1fr)}#mei-premium-report{gap:16px}}
+
+/* MEI V18.2 editorial refinement: scoped to premium report only */
+body.mei-report-mode #region{display:none}
+#mei-premium-report .mei-cover{padding:clamp(20px,3vw,32px);border-radius:16px}
+#mei-premium-report .mei-cover h1{font-size:clamp(26px,3.6vw,38px);margin:8px 0;line-height:1.15}
+#mei-premium-report .mei-cover .kicker{font-size:10px;letter-spacing:.12em;margin:0 0 8px}
+#mei-premium-report .mei-cover .mei-date{font-size:13px;margin:6px 0}
+#mei-premium-report .mei-score{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin:14px 0}
+#mei-premium-report .mei-score strong{font-size:clamp(34px,5vw,48px)}
+#mei-premium-report .mei-cover .mei-insight{font-size:15px;line-height:1.5;border-left:3px solid #aac6a0;padding-left:12px;margin:12px 0}
+#mei-premium-report .mei-cover .mei-short-boundary{font-size:12px;line-height:1.45;margin:8px 0 14px}
+#mei-premium-report #mei-top-status:empty{display:none}
+#mei-premium-report .mei-nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border:1px solid #43574b;border-radius:12px;background:#101812}
+#mei-premium-report .mei-nav a{display:inline-block;color:#e1ecdf;padding:9px 12px;border-radius:6px;font-size:13px;text-decoration:none}
+#mei-premium-report .mei-nav a:focus-visible,#mei-premium-report .mei-nav a:hover{outline:2px solid #9dc183;outline-offset:2px}
+#mei-premium-report section[id]{scroll-margin-top:96px}
+#mei-premium-report .panel{background:#fbfaf6!important;color:#23392e!important;border-color:#dbe5d8!important}
+#mei-premium-report .panel :is(h2,h3,h4,p,strong,span){color:#23392e}
+#mei-premium-report .mei-relative{background:#e9f1e7;border-left:3px solid #60947a;padding:12px;border-radius:4px}
+#mei-premium-report .mei-worksheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#mei-premium-report .mei-blank-line{display:block;min-height:26px;border-bottom:1px solid #bacbbd}
+@media(max-width:650px){#mei-premium-report .mei-worksheet{grid-template-columns:minmax(0,1fr)}#mei-premium-report .mei-nav a{font-size:12px;padding:8px}#mei-premium-report .mei-cover .mei-insight{font-size:14px}}
