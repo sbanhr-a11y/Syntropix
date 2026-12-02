@@ -1,0 +1,36 @@
+{
+  "stage": "V21C_TARGETED_BROWSER_ASSEMBLY",
+  "status": "STATIC_PASS_RUNTIME_PENDING",
+  "backend": "1994fbcc141f82f2e06fb6acdb30439e259e80ee",
+  "frontend": "962b99f6b72e55f156a9a47fecb623f5b4f8a5fc",
+  "runner": "MEI_V21C_Targeted_Browser_Runtime.py",
+  "sha256": "6c47a3a8747cdef16affe576c7586eab0c1f2c04521bbf7b5ca08b49955ed751",
+  "checks": [
+    "Python compilation",
+    "Node syntax",
+    "embedded bundle integrity",
+    "bundled extractor self-test"
+  ],
+  "targeted": [
+    "successful responses delayed before client consumption: reserve, complete, report, PDF, coach",
+    "same-document identity switch using actual SDK setSession",
+    "notice visibility and unchecked default",
+    "research opt-in disabled",
+    "report enrollment hidden",
+    "mobile layout and guide offset",
+    "cancel deletion",
+    "disabled deletion response fixture",
+    "actual legal hold denial",
+    "owner erasure and local cleanup",
+    "financial and consumed authorization preservation"
+  ],
+  "limits": [
+    "No actual browser execution in assembly environment",
+    "disabled erasure response is synthetic 503",
+    "confirmation decision controlled by test fixture",
+    "payment binding and recovery synthetic; no provider integration",
+    "no production or hosted acceptance",
+    "no claim that all browser race schedules covered"
+  ],
+  "productionModified": false
+}
