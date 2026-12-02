@@ -1,0 +1,35 @@
+{
+  "stage": "V20_SCOPED_SUCCESSOR_RUNTIME",
+  "source": "6a49e874f97eae336d12af30413ab15a870031ce",
+  "frontend": "6d6b74dbcee1943e4d3c0c8d4fc257f416bb4bc5",
+  "operatorReceipt": "Pasted markdown(10).md",
+  "result": "PASS_SCOPED_V20_SUCCESSOR",
+  "checks": {
+    "passed": 220,
+    "failed": 0
+  },
+  "pdfSha256": "4473cb03f6c65ef6dd74c23a3084404ee4d46ba10c6e2b8a37f300d0667e9271",
+  "evidenceDir": "/Users/apple/Downloads/MEI_V20_Evidence_mei-v20-a64d7c2879",
+  "artifacts": "/Users/apple/Downloads/MEI_V19_Synthetic_Report_mei-v20-a64d7c2879",
+  "preservation": {
+    "containerIds": true,
+    "detailedDocker": true,
+    "networkVolume": true,
+    "cleanup": true,
+    "rawEvidenceNotInspected": true,
+    "historicalV19DiscrepancyUnresolved": true
+  },
+  "startup": "Transient relay connection refused followed by LOCAL_AUTH_REST_READY PASS and real JWT acceptance",
+  "scope": "Reduced synthetic schema; actual Chrome, pinned frontend, Express reports router, GoTrue, PostgREST, PDFKit; synthetic approved purchase recovery, locked SDK 2.114.0; no full server, production schema, payment or hosted acceptance",
+  "remaining": [
+    "expired/concurrent recovery",
+    "approval revocation",
+    "in-flight identity races",
+    "browser deletion",
+    "retention enforcement and notice text",
+    "full legacy bypass and payment subject binding",
+    "production schema/ACL parity",
+    "direct V20 visual and raw infrastructure evidence inspection"
+  ],
+  "productionModified": false
+}
