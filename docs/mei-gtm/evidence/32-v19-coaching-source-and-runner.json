@@ -1,0 +1,39 @@
+{
+  "stage": "V19_GUIDED_COACH_SOURCE_AND_RUNNER",
+  "backend": "3fe436f57e8285e26321e0eac1fee55f11c24533",
+  "frontend": "69a2c46eff22eb65288f0919fa1a668460ec4b14",
+  "blobs": {
+    "coach": "7c571dec4348e9ce565317d2671c31ac142459c4",
+    "report": "23752b96574b6c16117ecc39e4e8b647f788ba61",
+    "routes": "d13e53c61449b23ca519b8ced650b1829fbf3068",
+    "frontend": "c144682c5f39e9bfc67422dcd9a0fe7175e01172",
+    "css": "3997466da43c72e0a48c0c45428a4dc64e430a0b"
+  },
+  "previousSourceExecution": {
+    "profiles": 1000,
+    "notNecessarilyUnique": true,
+    "coachingCasesPassed": 51000,
+    "invalidRequestRejections": 12,
+    "mockedRouteChecksPassed": 8
+  },
+  "runner": {
+    "file": "MEI_V19_Guided_Coach_Runtime.zip",
+    "sha256": "d3782ca4e77b26646147bf725981cf5d97c68001758b0d6d49a7d4ad06c33025",
+    "scriptSHA256": "183c649bb0b3a05740389ad6eb121679356c52d32bccc8464a648e989c5af04e",
+    "localChecks": [
+      "Python wrapper and inner compilation",
+      "Node harness syntax",
+      "ZIP integrity",
+      "embedded bundle integrity",
+      "offline extractor fixture"
+    ],
+    "runtime": "PENDING",
+    "coverage": "Retained V18.2 checks; six browser conversations; 51 real-JWT API combinations; denial checks; unique DOM; mobile controls and viewport segments; reload under another identity hides previous report and coaching. Does not test in-flight identity switch race."
+  },
+  "limitations": [
+    "No external generative AI calls or cost assessment completed; deterministic-only candidate.",
+    "Real browser/HTTP acceptance pending; no full hosted schema/payment/governance acceptance.",
+    "Mobile captures require visual inspection."
+  ],
+  "productionModified": false
+}
