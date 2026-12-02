@@ -144,3 +144,16 @@ body.mei-report-mode #region{display:none}
 #mei-premium-report .mei-worksheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #mei-premium-report .mei-blank-line{display:block;min-height:26px;border-bottom:1px solid #bacbbd}
 @media(max-width:650px){#mei-premium-report .mei-worksheet{grid-template-columns:minmax(0,1fr)}#mei-premium-report .mei-nav a{font-size:12px;padding:8px}#mei-premium-report .mei-cover .mei-insight{font-size:14px}}
+
+/* MEI V19: bounded developmental guide */
+#mei-premium-report .mei-guide-controls{display:grid;grid-template-columns:1fr;gap:10px;max-width:680px;margin:20px 0}
+#mei-premium-report .mei-guide-controls label{color:#18372c;font-size:13px;font-weight:600}
+#mei-premium-report .mei-guide-controls select{width:100%;min-width:0;min-height:44px;background:#fff;color:#18372c;border:1px solid #91a998;border-radius:8px;padding:10px;font-size:15px}
+#mei-premium-report .mei-guide-controls select:disabled{opacity:.65}
+#mei-premium-report .mei-guide-controls button{min-height:44px;justify-self:start;max-width:100%;white-space:normal}
+#mei-premium-report .mei-guide-controls :is(select,button):focus-visible{outline:3px solid #407859;outline-offset:3px}
+#mei-premium-report #mei-guide-result{margin-top:12px}
+#mei-premium-report #mei-guide-result ol{padding-left:24px;color:#23392e;line-height:1.65}
+#mei-premium-report #mei-guide-result li{margin-bottom:10px}
+#mei-premium-report #mei-guide-status{font-size:13px}
+@media(max-width:650px){#mei-premium-report .mei-guide-controls button{width:100%;justify-self:stretch}}
