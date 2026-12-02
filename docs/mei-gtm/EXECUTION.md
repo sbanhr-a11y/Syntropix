@@ -23,7 +23,7 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 14. Verify AI and fallback — PASS_SCOPED deterministic-only: real JWT 51 combinations, six browser topics, seven denial checks; direct visual review accepted. External generative AI not enabled or accepted.
 15. Synthetic profile tests — PASS_SCOPED: V18.2 1000 model executions, V19 51000 coaching cases, real authenticated synthetic runtime.
 16. PDF and mobile tests — PARTIAL: V18.2 actual PDF content/page count/score parity, desktop/tablet/mobile overflow and six screenshot captures PASS_SCOPED; direct visual inspection pending.
-17. Privacy/auth/recovery — PARTIAL: V20 source candidates committed; privacy acknowledgement integrated; retention/deletion, provisioning order, payment binding, full bypass audit, consolidated acceptance remain open. Evidence/35-v20-source-progress.json commit adfb02681b72d885ab924e5a8336cb8f7283b5eb.
+17. Privacy/auth/recovery — PARTIAL: source candidates including erasure API committed; V20 scoped successor assembled and static checks pass, operator preflight PASS. Runtime not executed; retention and browser erasure, distinct concurrency/expiry/revocation tests, production parity remain open. Evidence/36-v20-scoped-successor-assembly.json commit 2329ee80bc4b4370a01044435a05ba4ccc98e116.
 18. Landing page — OPEN.
 19. Functional automated demo — OPEN.
 20. Pricing verification — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-V19.1 scoped acceptance frozen; evidence/34-v19-1-scoped-acceptance.json. Historical Docker discrepancy remains unresolved. V20 source progress recorded in evidence/35-v20-source-progress.json commit adfb02681b72d885ab924e5a8336cb8f7283b5eb. Steps 1–10,12–15 scoped accepted (14/27,51.9%); Steps 11,16,17 partial. Resume lifecycle controls and consolidated runner, not V19. All nine gates OPEN; production HOLD.
+V19 frozen; historical Docker discrepancy remains unresolved. V20 scoped successor assembled, static checks PASS, operator preflight PASS, actual Mac runtime pending. Evidence/36-v20-scoped-successor-assembly.json commit 2329ee80bc4b4370a01044435a05ba4ccc98e116. Accepted 14/27 (51.9%), Steps 11,16,17 partial. Retention, full lifecycle and production parity remain open; all nine gates OPEN; production HOLD.
