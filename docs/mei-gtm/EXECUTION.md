@@ -18,7 +18,7 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 9. Establish runtime/report baseline — PASS_SCOPED: actual Chrome questionnaire, lost acknowledgment recovery, stored score parity and downloaded PDF parity accepted under V17.1 synthetic fixture. Actual PDF visual artifact not inspected, hosted/custom-domain and full schema/server parity remain open at Steps 10,16,24–26.
 10. Review actual report — PASS_SCOPED review completed: actual 11-page PDF fingerprint matches operator receipt; all pages rendered and inspected, desktop/mobile top viewports reviewed. Premium quality CHANGES_REQUIRED, evidence/28-v18-actual-visual-review.json commit 13639f7dd7fe650abbf4d517f86d51353ccc8cce. Remediation tracked in Steps 11–13 and 16.
 11. Correct interpretation language — PARTIAL: V18.2 1000/1000 model checks and actual integrated personalized insight acceptance PASS_SCOPED; direct report copy and remaining intake/marketing claims review pending.
-12. Upgrade report UI/UX — PARTIAL: V18.2 actual browser/PDF, section navigation, top download, worksheet and desktop/tablet/mobile overflow checks PASS_SCOPED; direct visual inspection pending.
+12. Upgrade report UI/UX — PASS_SCOPED: V18.2 actual runtime and direct artifact review support core MVP design; mobile capture anomaly tracked in Step 16.
 13. Verify personalized development plan — PASS_SCOPED at V18.2 pins: 1000 model profile executions and actual premium capability/plan/worksheet acceptance; no empirical efficacy established.
 14. Verify AI and fallback — OPEN.
 15. Synthetic profile tests — PARTIAL: V18.2 exact model 1000/1000 and one integrated synthetic profile accepted; coach/fallback profile tests pending.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-V18.2 106/106 operator runtime checks PASS_SCOPED; evidence/30-v18-2-runtime-acceptance.json commit 6bb4b4af0bb20cf7f3f4bd8d762f821e80e7153a. Historical V18.1 retained. Initial relay readiness warning recovered; no standalone rerun. Steps 1–10 and 13 accepted scoped (11/27, 40.7%); Steps 11,12,15,16 partial. Next review exact retained PDF and six screenshots, then V19 coaching/fallback. All nine release gates OPEN; no production deployment.
+V18.2 106/106 runtime PASS_SCOPED retained. Direct artifact review evidence/31-v18-2-visual-review.json commit 058b695443ad0483d41d84f5188364f54a9da533. Steps 1–10,12,13 accepted (12/27,44.4%). Steps 11,15,16 partial. Next V19 grounded coach and fallback; all gates OPEN.
