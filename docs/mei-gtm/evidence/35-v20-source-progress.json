@@ -1,0 +1,32 @@
+{
+  "stage": "V20_SOURCE_PROGRESS",
+  "status": "PARTIAL_NOT_RUNTIME_ACCEPTED",
+  "frontend": "6d6b74dbcee1943e4d3c0c8d4fc257f416bb4bc5",
+  "backend": "903f4204eb73b460bff8fa6f469751f2687f9e9b",
+  "commits": {
+    "identityRecovery": "c9eb2a91db1d5d6d71a956280fe7e92b5e40a9d9",
+    "identityApi": "34a696af137c6b3ca0ae0041229cc260b17ddc2f",
+    "browserGuard": "edc17826a759dcac4deb0948abc6adc095b1205b",
+    "dockerHelper": "e04f996945959f163cefb51e0ef734aa687c4303",
+    "aliases": "6cd8cdf86d2c10151b1c19b8bc4b5c6d201556d5",
+    "provisioning": "cd530d7ebbb2d63bfef4d2e70190954ad08d7ce1",
+    "enrollmentApi": "c0c99f6a07841fb037d165e0fd9d0e5a40e801ef",
+    "browserEnrollment": "f92144b1991a3b2842b2b2ec617262352c2e4c07",
+    "privacySql": "e7e2259ed4f085b8c3c9b5303e5ff84cb2ff6d75"
+  },
+  "tests": {
+    "priorGuardSource": "4/4",
+    "priorAliases": "8/8",
+    "browserPrivacySyntax": "PASS"
+  },
+  "open": [
+    "approved notice text and version binding",
+    "retention and deletion with non-reissuance and financial holds",
+    "shared sign-in provisioning order",
+    "payment subject binding",
+    "legacy full server bypass audit",
+    "consolidated runner assembly and runtime",
+    "Docker network/volume preservation"
+  ],
+  "productionModified": false
+}
