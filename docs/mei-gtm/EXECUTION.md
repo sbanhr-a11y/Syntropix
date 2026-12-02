@@ -20,8 +20,8 @@ Frontend 8d4af3877c3d90ba75d4464e0eb181776ee33763; registry blob bd9ae2b8b4537f8
 11. Correct interpretation language — PARTIAL: V18.2 1000/1000 model checks and actual integrated personalized insight acceptance PASS_SCOPED; direct report copy and remaining intake/marketing claims review pending.
 12. Upgrade report UI/UX — PASS_SCOPED: V18.2 actual runtime and direct artifact review support core MVP design; mobile capture anomaly tracked in Step 16.
 13. Verify personalized development plan — PASS_SCOPED at V18.2 pins: 1000 model profile executions and actual premium capability/plan/worksheet acceptance; no empirical efficacy established.
-14. Verify AI and fallback — OPEN.
-15. Synthetic profile tests — PARTIAL: V18.2 exact model 1000/1000 and one integrated synthetic profile accepted; coach/fallback profile tests pending.
+14. Verify AI and fallback — PARTIAL: deterministic-only V19 coaching implemented; 51000/51000 model cases, 12 invalid requests, 8 mocked route checks passed; real-JWT browser acceptance pending. No generative provider enabled or assessed for cost.
+15. Synthetic profile tests — PARTIAL: V18.2 model 1000/1000 and V19 coaching 51000/51000 case executions (not unique profiles), runtime acceptance pending.
 16. PDF and mobile tests — PARTIAL: V18.2 actual PDF content/page count/score parity, desktop/tablet/mobile overflow and six screenshot captures PASS_SCOPED; direct visual inspection pending.
 17. Privacy/auth/recovery — OPEN.
 18. Landing page — OPEN.
@@ -38,4 +38,4 @@ Day 1 steps 1–9; Day 2 steps 10–17; Day 3 steps 18–27. Step 2 evidence ext
 ## Gates
 G1 questionnaire/version/keys; G2 scoring integrity; G3 runtime; G4 actual reports; G5 AI grounded/fallback; G6 privacy/security; G7 payment/access; G8 commercial assets; G9 exact-version QA/governance/rollback. All OPEN. Release HOLD. Empirical validity not established; actual human evidence cannot be substituted by AI. Existing governance must explicitly permit developmental release; if not, hold.
 ## Next
-V18.2 106/106 runtime PASS_SCOPED retained. Direct artifact review evidence/31-v18-2-visual-review.json commit 058b695443ad0483d41d84f5188364f54a9da533. Steps 1–10,12,13 accepted (12/27,44.4%). Steps 11,15,16 partial. Next V19 grounded coach and fallback; all gates OPEN.
+V19 deterministic coach exact application commits and consolidated acceptance runner recorded in evidence/32-v19-coaching-source-and-runner.json commit 3b2147e30e6963656344188ff4bb8ccf48d1d920. Local runner compilation, JS syntax, archive and extractor checks PASS. Execute runner once, review actual coaching and mobile segments. No live provider enabled; in-flight identity race, hosted/payment/full schema and governance remain open. Historical V18.2 106/106 retained. Steps 1–10,12,13 accepted scoped (12/27,44.4%); Steps 11,14,15,16 partial. All nine gates OPEN. No production deployment.
