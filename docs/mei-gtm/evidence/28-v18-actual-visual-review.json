@@ -1,0 +1,71 @@
+{
+  "stage": "MEI_V18_1_ACTUAL_ARTIFACT_REVIEW",
+  "source": "d8a2f458c335d62b2a77385fe8594d1229ab9f4c",
+  "frontend_source": "47d5b0af71ff2bb9339623f7abf96fedc8acf0aa",
+  "pdf": {
+    "sha256": "3ee18dd16edd6148a162565ab3b7411a2d391a16ab386cdbf1a762cadad9d8ae",
+    "operatorFingerprintMatch": true,
+    "pages": 11,
+    "review": "Actual uploaded PDF rendered via PyMuPDF; all pages inspected as contact sheet; complete extracted text reviewed; body content bottom positions measured excluding footer.",
+    "bodyBottomPt": [
+      605,
+      527,
+      432,
+      432,
+      447,
+      432,
+      432,
+      649,
+      619,
+      603,
+      432
+    ],
+    "pageHeightPt": 842
+  },
+  "screenshots": {
+    "desktop": "Actual supplied 1280x900 screenshot, top viewport only",
+    "mobile": "Actual supplied 390x844 screenshot, top viewport only",
+    "limitations": "Lower report sections not shown; cannot certify full browser visual experience."
+  },
+  "decision": "CHANGES_REQUIRED_PREMIUM_QUALITY; historical V18.1 functional 96/96 scoped PASS retained",
+  "findings": [
+    {
+      "id": "V18Q01",
+      "area": "browser",
+      "priority": "high",
+      "finding": "Cover and disclaimer dominate viewport, limited immediate insights; currency selector remains; no visible download or section navigation in captured viewport."
+    },
+    {
+      "id": "V18Q02",
+      "area": "PDF",
+      "priority": "high",
+      "finding": "Five capability pages end near 51–53% page height; sparse and repetitive; profile story dense single paragraph."
+    },
+    {
+      "id": "V18Q03",
+      "area": "content",
+      "priority": "high",
+      "finding": "Capability scenario/practice/monitor narratives mostly fixed; insufficient score-grounded cross-dimension hypotheses; avoid unsupported performance inference."
+    },
+    {
+      "id": "V18Q04",
+      "area": "roadmap",
+      "priority": "high",
+      "finding": "Repeated first and second practice across phases; generic 'Choose a relevant practice 2'; require continuity and differentiated progression."
+    },
+    {
+      "id": "V18Q05",
+      "area": "monitoring",
+      "priority": "high",
+      "finding": "Progress scorecard is descriptive sentence, not actionable worksheet; add usable tracker and debrief."
+    },
+    {
+      "id": "V18Q06",
+      "area": "claims",
+      "priority": "medium",
+      "finding": "Reviewed report language preserves self-report limitations and high-stakes exclusions; remaining intake/marketing claims unreviewed."
+    }
+  ],
+  "next": "V18.2 premium quality remediation; preserve authoritative scoring, identity ownership, existing report design contract and no additional expenditure. Targeted rendering/browser regressions after source change, full-page screenshots. Then V19 grounded coach/fallback.",
+  "productionModified": false
+}
