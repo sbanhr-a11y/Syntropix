@@ -1,0 +1,38 @@
+{
+  "stage": "V25B_PROVIDER_NEUTRAL_SETTLEMENT_CANDIDATE",
+  "status": "PARTIAL_SOURCE_IMPLEMENTED_ACTIVATION_LOCKED",
+  "backend": "3485b269597d2a17a9c6d4a62ecc5e2b45cf962d",
+  "baseAcceptedBackend": "6969d8c180ca147f8c27ee0a237b054255c9dd9b",
+  "acceptedFrontend": "dea9dbb38101161cc10aa0ab1b2582d47ac70b9f",
+  "blobs": {
+    "docs/mei-gtm/provider-order-binding-v25b-candidate.sql": "5e2a4be5f0f27b895acd14c00398ea219dd86d0e",
+    "docs/mei-gtm/provider-settlement-v25b-candidate.sql": "23c63ea343c4796013a1fe99a1c99cfad808f92c",
+    "src/modules/payments/meiProviderEvidenceV25B.js": "62e6ec6813a36dc242157692ca7638e4f5135f05",
+    "src/modules/payments/meiProviderEvidenceV25B.test.js": "368b3863c1967d343a601f5c1d45ce3a1494699e"
+  },
+  "commits": [
+    "9e8d3228f5cf986a3ef49803b7f78433f1e26cd1",
+    "50f861df18bcc47d4e4b87fc657f9ac85cf6ad2c",
+    "61f46922c6ef2fc19e11d247a0db9f0ff1e5e72a",
+    "3485b269597d2a17a9c6d4a62ecc5e2b45cf962d"
+  ],
+  "validation": {
+    "pureJavascriptAssertions": 21,
+    "passed": 21,
+    "method": "Executed exact fetched JS and test bodies with synchronous assertion adapter; native Node test runner not executed.",
+    "sqlRuntime": "NOT_RUN",
+    "providerCalls": "NONE"
+  },
+  "scope": "Additive unapplied SQL candidates, unmounted Razorpay evidence validator and offline tests; provider config default false, settlement activation CHECK prevents enablement. Order binding owner-only, no runtime grants; evidence quarantine not authoritative; atomic purchase/token/authorization function is activation-locked. No changes to accepted assessment source.",
+  "remaining": [
+    "Trusted provider-authenticated evidence and independently approved issuer key custody/signature verification",
+    "Generalize reservation, completion triggers, recovery, read and revocation/erasure lifecycle for native provider authorization",
+    "Refund/reversal and expired paid-order reconciliation",
+    "Cross-product provider payment replay including legacy provider paths",
+    "SQL runtime and effective ACL/role verification",
+    "Actual merchant activation, transaction fees and founder authorization",
+    "Full server, hosted parity, migration rollback and independent exact-version review"
+  ],
+  "productionModified": false,
+  "activation": false
+}
