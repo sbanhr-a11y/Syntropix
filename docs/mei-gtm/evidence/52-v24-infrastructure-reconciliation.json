@@ -1,0 +1,25 @@
+{
+  "stage": "V24_INFRASTRUCTURE_RECONCILIATION",
+  "source": "6969d8c180ca147f8c27ee0a237b054255c9dd9b",
+  "operatorReceipt": "Pasted markdown(20261203-101806).md",
+  "beforeUtc": "2026-12-03T10:08:32.917498+00:00",
+  "afterUtc": "2026-12-03T10:10:15.900361+00:00",
+  "before": 77,
+  "after": 76,
+  "added": 0,
+  "removed": [
+    {
+      "id": "21c0d31a16cd8c55baa5c2fa76adcc1962d0367a1a7ccb4ffa751bfa5ee9839b",
+      "name": "syntropix-step4-v15-crm-a3d2785b9427",
+      "ownedByV24": false
+    }
+  ],
+  "remainingNameImageStateChanges": 0,
+  "residualOwned": 0,
+  "ownedCleanup": "PASS",
+  "eventRetrievalFailed": false,
+  "retainedEventCount": 252,
+  "missingContainerEvents": 0,
+  "conclusion": "Inventory discrepancy isolated to one non-V24 named CRM test container. Retained event window shows V24-owned teardown; missing CRM container removal actor not established. Preserve V24 33/33 functional pass and owned cleanup; original strict infrastructure preservation HOLD remains until contemporaneous CRM cleanup evidence or authorized exception. No rerun unchanged.",
+  "productionModified": false
+}
