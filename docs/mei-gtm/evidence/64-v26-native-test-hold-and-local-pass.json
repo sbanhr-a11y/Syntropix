@@ -1,0 +1,37 @@
+{
+  "stage": "V26_NATIVE_TEST_HOLD_AND_EXACT_LOCAL_PASS",
+  "source": "2439e9a94c5b87159a2bc2aba08323269fb4d8f4",
+  "operator": {
+    "result": "HOLD",
+    "stage": "V26_NATIVE_TESTS_ONLY",
+    "nativeTestAssertion": false,
+    "all36SourcePins": true,
+    "providerNotReached": true,
+    "dockerBaselineNotReached": true,
+    "cleanupAndPreservationFlags": "false in original runner; no baseline or container ID recorded, not proof of damage",
+    "evidenceDir": "/Users/apple/Downloads/MEI_V26_Evidence_mei-v26-e8cd23e44c75"
+  },
+  "independentNative": {
+    "node": "v22.16.0",
+    "sourceBlob": "be164e517f32701e24516cf411c0d351602c4e1b",
+    "testBlob": "8bf468576d5566c446a408c4c6cc5a80919ab463",
+    "tests": 12,
+    "pass": 12,
+    "fail": 0,
+    "skipped": 0,
+    "reporter": "tap",
+    "tapSha256": "25299bb99fedbad2b52d7733bea18f8a7699154f90514d7e4b67d46043cc0001"
+  },
+  "successor": {
+    "file": "MEI_V26_1_Provider_Connected_Acceptance.py",
+    "sha256": "0e26f9f6a8b8ce95d5cea3c255049cb201bab9baef8a91673766abc151dfdf0b",
+    "pythonCompile": "PASS",
+    "staticIdentity": "PASS",
+    "sourceUnchanged": true,
+    "explicitTap": true,
+    "macRuntime": "PENDING"
+  },
+  "cause": "Original Mac test failure not proven; missing diagnostic output and unspecified reporter identified. Corrected runner retains diagnostics and distinguishes unmeasured infrastructure from failure.",
+  "release": "HOLD",
+  "charter": "15/27"
+}
