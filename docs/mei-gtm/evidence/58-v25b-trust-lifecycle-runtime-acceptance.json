@@ -1,0 +1,46 @@
+{
+  "stage": "MEI_V25B_SYNTHETIC_TRUST_LIFECYCLE",
+  "result": "PASS_SCOPED_V25B_SYNTHETIC_TRUST_LIFECYCLE",
+  "backend": "cd0bd54deb542cff50a0c8e3335873f27e86fc7f",
+  "operatorReceipt": "Pasted markdown(20261203-113614).md",
+  "receiptFileSha256": "2e5d5bab0c5e71f90f7ff3b703a1e69b9186ed14da15cbe44a7bd18a34588d61",
+  "receiptReconciliation": "Programmatically parsed complete JSON receipt; all 160 check values true. Partial TAP text starts at test 32; native summary 57 pass, 0 fail, cancelled, skipped or todo. Trailing duplicated/truncated text follows completed receipt and does not constitute a separate complete run.",
+  "counts": {
+    "recordedChecks": 160,
+    "passed": 160,
+    "failed": 0,
+    "targetedDatabaseChecks": 71,
+    "finalInfrastructureChecks": 3,
+    "nativeNodeTests": 57,
+    "nativeNodePassed": 57,
+    "nativeNodeFailed": 0
+  },
+  "infrastructure": {
+    "DISPOSABLE_CLEANUP": true,
+    "V20_DETAILED_DOCKER_PRESERVATION": true,
+    "NETWORK_VOLUME_IMAGE_PRESERVATION": true,
+    "NETWORK_NONE": true,
+    "NO_PUBLISHED_PORTS": true,
+    "TMPFS_PGDATA": true,
+    "FIXTURE_LOCK_RESTORED": true
+  },
+  "evidenceDir": "/Users/apple/Downloads/MEI_V25B_Evidence_mei-v25b-f2e01523c33f",
+  "scope": "Native Node crypto tests with synthetic provider reads; isolated PG17.6 SQL with synthetic identities and direct fixture verifier login. No real provider, JWT, HTTP, full server or hosted parity. Fixture-only unlock never touches production.",
+  "rawEvidenceDirInspected": false,
+  "productionModified": false,
+  "fixtureOnlyUnlock": true,
+  "historicalV24Preservation": "HOLD retained historically",
+  "decision": "Freeze scoped V25B runtime evidence at exact source. No unchanged rerun. No release authorization.",
+  "remaining": [
+    "actual merchant activation and fee approval",
+    "independent credential custody and provider TEST authorization",
+    "actual authenticated provider GET and deployed evidence recorder/settler separation",
+    "provider-native server-created orders",
+    "authenticated refund/reversal/dispute ingestion",
+    "all-product native replay registry adoption and generic entitlement/report bypass review",
+    "production effective roles/ACL and migration/rollback",
+    "actual JWT/full-server/hosted parity",
+    "approved pricing/privacy/retention and commercial assets",
+    "independent exact-version release approval"
+  ]
+}
