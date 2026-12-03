@@ -1,0 +1,14 @@
+{
+  "stage": "V22_COMMERCIAL_PACKAGE_ASSEMBLY",
+  "status": "PYTHON_COMPILED_RUNTIME_PENDING",
+  "backend": "4b1d07ace604d28143a642b8b32c0945a6831a1d",
+  "runner": "MEI_V22_Commercial_Acceptance.py",
+  "sha256": "a745f4e6124edb0d7d7880dc5d4ed5a49856910052d33a3c3eaec422a4603acb",
+  "pins": {
+    "docs/mei-gtm/atomic-upi-checkout-v22-candidate.sql": "e536d9d0b47f99777b4e562df1c414a313ec7d1e",
+    "docs/mei-gtm/checkout-recovery-v22-candidate.sql": "608ff0dfb412b346ec3813b2081e22644d5e16fb",
+    "src/modules/reports/meiRoutes.js": "1936bac4246dc032bb4c3db01fe78954e16e7493"
+  },
+  "scope": "Targeted synthetic operator-confirmed UPI settlement, real authentication and API; concurrency, injected rollback, replay and recovery assertions. Test INR1499 is not production price approval. No actual payment provider, checkout frontend, full server or production acceptance.",
+  "productionModified": false
+}
