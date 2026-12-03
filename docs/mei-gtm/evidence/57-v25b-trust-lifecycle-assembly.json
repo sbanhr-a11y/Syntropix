@@ -1,0 +1,41 @@
+{
+  "stage": "V25B_TRUST_LIFECYCLE_CANDIDATE",
+  "status": "SOURCE_IMPLEMENTED_SCOPED_PACKAGE_STATIC_PASS_RUNTIME_PENDING",
+  "backend": "cd0bd54deb542cff50a0c8e3335873f27e86fc7f",
+  "baseAcceptedBackend": "6969d8c180ca147f8c27ee0a237b054255c9dd9b",
+  "acceptedFrontend": "dea9dbb38101161cc10aa0ab1b2582d47ac70b9f",
+  "pins": {
+    "provider-order-binding-v25b-candidate.sql": "8a9edbd1d3b624acf59c2c49357b9dd4517c195a",
+    "provider-settlement-v25b-candidate.sql": "23c63ea343c4796013a1fe99a1c99cfad808f92c",
+    "provider-lifecycle-v25b-candidate.sql": "86414ee944947b2f3903093730cb9d82b1b6e792",
+    "provider-trust-reconciliation-v25b-candidate.sql": "53067fd0c415c6af546f62a79163f3848221c21a",
+    "meiCompletionService.js": "ffeea559c4f3d4debf94063f13589d2ea542fcff",
+    "meiProviderAttestationV25B.js": "ece2ebd49efc618c13a5b8914b9c478abe9289d6",
+    "meiRazorpayTestVerifierV25B.js": "785ba20820fe5a7ea8d8aa2f14adea56d0f98cd0",
+    "meiProviderEvidenceRecorderV25B.js": "3efb0d0d9e8adb523f153c3a68e50c2bd82de7c1"
+  },
+  "runner": "MEI_V25B_Trust_Lifecycle_Acceptance.py",
+  "runnerSha256": "2c399f07029110c92172b158cb579b362637f26c6ec1c6d1831b286756288c99",
+  "validation": {
+    "fetchedJavaScriptSyntax": "PASS",
+    "sqlDollarDelimiterCheck": "PASS_NOT_SQL_PARSE",
+    "pythonCompilation": "PASS",
+    "packageStaticIdentity": "PASS",
+    "expectedNativeAssertions": 57,
+    "nativeNodeRuntime": "NOT_RUN",
+    "sqlRuntime": "NOT_RUN",
+    "providerCalls": "NONE"
+  },
+  "scope": "Additive unapplied SQL and unmounted TEST-only verifier/recorder; coordinated report-service RPC change. Distinct direct evidence login, Node Ed25519 verification and DB fingerprint/issuer/expiry/one-use linkage; PostgreSQL does NOT independently verify signature and actual verifier custody unproven. Native order/payment collision registry integrated only for MEI; pre-existing cross-product registry fixture tests planned, not all other products. Late-capture policy default false, owner-only suspension not authenticated refund processing. Runner uses pinned network-none PG17.6 tmpfs, synthetic DB identities and actual fixture direct login; native Node tests use injected fake provider reads; SQL recorder parameters are captured from adapter then passed to psql, not actual deployed dedicated Node DB client. Fixture-only unlock inside disposable PG, restoration on success, never production. No real JWT/browser/full server/hosted or production ACL proof.",
+  "remaining": [
+    "Mac runtime and exact-source acceptance",
+    "Approved real provider account and fees, test authorization and operational credential/key custody",
+    "Independent trusted-boundary review and effective production ACL/role verification",
+    "Provider-native server-created order initiation, deployed recorder/settler separation and actual provider GET evidence",
+    "Authenticated refund/reversal/dispute event ingestion and approved policies",
+    "All other product provider writers adopt shared replay registry; legacy generic entitlement and report bypass review",
+    "Coordinated production migration/rollback, full server, hosted and independent exact-version approval"
+  ],
+  "productionModified": false,
+  "paymentActivation": false
+}
