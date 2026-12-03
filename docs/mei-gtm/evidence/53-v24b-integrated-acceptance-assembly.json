@@ -1,0 +1,28 @@
+{
+  "stage": "MEI_V24B_INTEGRATED_BROWSER_LEGACY_HTTP_ASSEMBLY",
+  "status": "STATIC_PASS_RUNTIME_PENDING",
+  "backend": "6969d8c180ca147f8c27ee0a237b054255c9dd9b",
+  "frontend": "dea9dbb38101161cc10aa0ab1b2582d47ac70b9f",
+  "runner": "MEI_V24B_Integrated_Browser_Legacy_HTTP.py",
+  "sha256": "d0a50a4a52cc0fa62bbdb7e7872d1766cf96bc6ece76d2c2fba5ab98b6361e15",
+  "bundleSha256": "e25c2158798e62b35bb18921e82fbec4b5ff44eb8583c24e82ea26e40e543610",
+  "staticChecks": [
+    "Python compilation",
+    "Node browser syntax",
+    "Node Express bootstrap syntax",
+    "ZIP integrity",
+    "extracted runner and browser byte equality",
+    "V24B embedded identity",
+    "bundled extractor self-test"
+  ],
+  "scope": "Actual Chrome renewal, reload draft preservation, checkout restoration without draft and expired unfinished recovery; actual reports and legacy payments Express routers; real synthetic JWT and database; email delivery stubbed. No full server, bank verification, direct checkout restore with existing draft, or hosted parity.",
+  "infrastructure": "Existing strict preservation retained; new read-only preflight denies active syntropix-step4-v15-crm-* containers. Prior V24 historical CRM cleanup attribution still HOLD; exact independent CRM receipt not located.",
+  "productionModified": false,
+  "remaining": [
+    "V24B actual runtime",
+    "historical V24 strict preservation reconciliation",
+    "authoritative bank/provider verification",
+    "full-server and production schema/permissions parity",
+    "approved pricing privacy retention and GTM requirements"
+  ]
+}
