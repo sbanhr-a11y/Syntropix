@@ -1,0 +1,27 @@
+{
+  "stage": "V27_CONSOLIDATED_SOURCE_PROGRESS",
+  "backend": {
+    "routes": "c920d4fc82e78b3053e5d04b5a9e264c9c357870",
+    "captureRecovery": "1dbe7ce77dd6dab38bc2826d0b7f17070d72c2b5",
+    "lookups": "51d9b972fd8204cf8c5ab6dbda3745899078da91",
+    "acl": "caf5c376dbbacf654266924bd89040c114be6128",
+    "adapters": "1ec3425c2a478e947b56c75cc60b63a55afdf5ce"
+  },
+  "frontend": {
+    "checkout": "e45515db1bbba571b3ebebe18b0da3e8612153e1",
+    "restore": "22517455fe2e0faa6d941857dc9a00a6922ce5c5",
+    "copy": "b049a40a97a5544f678c52c9d6c850f794ecf712",
+    "preview": "b975ab49bce6f660391b1b298e6ac72a9fd51045"
+  },
+  "acceptedEvidence": "V26.2 frozen",
+  "remaining": [
+    "durable capture queue and worker retry/replay persistence",
+    "authenticated service transport and mounted composition",
+    "actual JWT/browser/runtime and successor ACL acceptance",
+    "commercial full sample report demo, pricing and policy approval",
+    "independent review and authorized deployment"
+  ],
+  "runtime": "NOT_EXECUTED",
+  "release": "HOLD",
+  "charter": "15/27"
+}
