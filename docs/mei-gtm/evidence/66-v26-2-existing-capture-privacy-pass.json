@@ -1,0 +1,22 @@
+{
+  "stage": "V26_2_EXISTING_CAPTURE_PRIVACY_FIXTURE",
+  "source": "2439e9a94c5b87159a2bc2aba08323269fb4d8f4",
+  "receiptSha256": "e6207bf066585839928d6425ae393f640b9a8f1aafcefd5ba6acd8c69846a044",
+  "checks": 130,
+  "pass": 130,
+  "fail": 0,
+  "result": "PASS_SCOPED_V26_2_EXISTING_CAPTURE_PRIVACY_FIXTURE",
+  "evidenceDir": "/Users/apple/Downloads/MEI_V26_2_Evidence_mei-v26-2-eae938d0be53",
+  "priorNativeReused": true,
+  "newProviderOrders": 0,
+  "newPayments": 0,
+  "privacyDenialAndAcknowledgement": true,
+  "assessmentReservationRecoveryCompletionReport": true,
+  "foreignReportDenied": true,
+  "singleReport": true,
+  "fixtureRelocked": true,
+  "infrastructurePreservation": true,
+  "limitations": "Reconstructed synthetic fixture using original captured TEST payment; no deployed router, JWT, webhook, hosted parity or production acceptance.",
+  "release": "HOLD",
+  "charter": "15/27 accepted"
+}
