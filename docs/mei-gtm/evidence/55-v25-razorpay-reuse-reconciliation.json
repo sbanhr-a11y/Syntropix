@@ -1,0 +1,31 @@
+{
+  "stage": "V25_RAZORPAY_REUSE_RECONCILIATION",
+  "status": "SOURCE_RECONCILED_PROVIDER_HOLD",
+  "sourceRef": "feature/razorpay-gate2-readiness-20261014",
+  "sourceBlobs": {
+    "reviewDisposition": "d869248515a1038295782587ae9604d927ee81f6",
+    "deploymentGate": "e14dbca3cf0a16324c0119fbbe7863199dcae440",
+    "r3r4ReviewHandoff": "f9f0187adc74b5f4419878fabceaef1bc449d275",
+    "isolatedVerifier": "91a7d9f24f37a89acd2de6f0abac8e980c04dcf5",
+    "testOrders": "f2a8096432a1e61e9a140cde7a6633f03330eae5",
+    "grantIssuer": "ea6c1f7009c2ba5f6cffc61bfefd1f3d19c03ecc",
+    "refundCoordinator": "28d7ec1e172ee49a4f00f4da24233d5b39469820"
+  },
+  "historicalReview": "AI approval restricted to disposable distinct login pattern; original independent rejection not superseded in inspected records; actual provider GET explicitly requires authorization.",
+  "reuse": [
+    "fixed provider HTTPS host and test-only credentials gate",
+    "integer paise and exact capture/order/currency validation",
+    "Ed25519 signed short-lived evidence structure",
+    "serialized refund/grant locking principles"
+  ],
+  "gaps": [
+    "merchant activation and fees unverified",
+    "provider verifier does not check refunded amount in readCapturedPayment",
+    "historical hardcoded MEI price INR1999 conflicts with unapproved MEI synthetic INR1499",
+    "legacy Razorpay test ledger not equivalent to MEI UPI claim/approval schema",
+    "trusted signature verification and independent key custody not established",
+    "actual provider evidence and exact migration privilege controls open"
+  ],
+  "decision": "No whole branch merge. Preserve V20–V24B evidence. Do not activate provider or copy secrets. Prepare separately reviewed provider-neutral settlement bridge and migrate only after authoritative provider feasibility and fee approval. Progress non-payment commercial assets independently.",
+  "productionModified": false
+}
