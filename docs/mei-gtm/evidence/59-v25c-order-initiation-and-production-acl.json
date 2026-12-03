@@ -1,0 +1,45 @@
+{
+  "stage": "V25C_ORDER_INITIATION_AND_PRODUCTION_ACL",
+  "status": "PARTIAL_SOURCE_COMMITTED",
+  "backend": "de44bfcf847a3f94f9645424aa6b07278263e2b4",
+  "acceptedBaseline": "cd0bd54deb542cff50a0c8e3335873f27e86fc7f",
+  "commits": [
+    "1a56c8f3b666c4000931f85de79e5ddc563ba9e3",
+    "8f47dde50e1582a08da7c5286e7cad4d65ca8189",
+    "de44bfcf847a3f94f9645424aa6b07278263e2b4"
+  ],
+  "productionCatalog": {
+    "tables": [
+      "assessment_data",
+      "entitlements",
+      "purchase_history",
+      "upi_payment_requests",
+      "users"
+    ],
+    "rls": true,
+    "forceRls": false,
+    "anonAuthenticatedAuthenticatorDirectTableDml": false,
+    "serviceRoleSelectInsertUpdateDeleteTruncate": true,
+    "serviceRoleBypassRls": true,
+    "scope": "read-only effective table privileges; column, function, memberships and indirect paths not reconciled"
+  },
+  "tests": {
+    "passed": 14,
+    "total": 14,
+    "method": "exact fetched JS test bodies executed with JS assertion adapter, not native Node",
+    "sqlRuntime": "not run"
+  },
+  "scope": "Owner-only durable TEST order attempt, unmounted coordinator; no actual transport or reconciliation reader, no deployment; provider settlement lock unchanged.",
+  "remaining": [
+    "provider fees and merchant activation",
+    "authenticated provider transport and order reconciliation reader",
+    "separate operational login custody",
+    "refund ingestion",
+    "global replay adoption",
+    "effective column/function/role privileges",
+    "migration and rollback",
+    "full server and hosted acceptance",
+    "commercial assets"
+  ],
+  "productionModified": false
+}
