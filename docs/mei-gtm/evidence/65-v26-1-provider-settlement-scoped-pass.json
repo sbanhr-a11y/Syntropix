@@ -1,0 +1,22 @@
+{
+  "stage": "V26_1_PROVIDER_CONNECTED_PARTIAL_ACCEPTANCE",
+  "source": "2439e9a94c5b87159a2bc2aba08323269fb4d8f4",
+  "operator": {
+    "nativeTests": 12,
+    "actualTestOrder": true,
+    "browserCallback": true,
+    "actualCapture": true,
+    "signedEvidence": true,
+    "atomicFixtureSettlement": true,
+    "verifiedPaymentStatus": true,
+    "foreignSubjectDenied": true,
+    "cleanup": true,
+    "dockerPreservation": true,
+    "networkVolumeImagePreservation": true,
+    "orderFingerprint": "e4a59c93b1a45f2cfb812700c77b45dbbdf050a1faac002f70b54d894102f00d",
+    "evidenceDir": "/Users/apple/Downloads/MEI_V26_1_Evidence_mei-v26-1-e924c7ec1cc7"
+  },
+  "failure": "ASSESSMENT_ACCESS: MEI privacy acknowledgement required",
+  "disposition": "Freeze actual TEST payment and fixture settlement scoped evidence; overall HOLD. Privacy trigger correctly denied missing acknowledgement. Fresh fixture reconstruction must use existing captured order via authenticated GET, fingerprint match and original receipt; no new order/payment; no production or actual customer identity restoration.",
+  "release": "HOLD"
+}
