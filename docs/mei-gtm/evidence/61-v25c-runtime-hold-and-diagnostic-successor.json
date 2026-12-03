@@ -1,0 +1,38 @@
+{
+  "stage": "V25C_RUNTIME_HOLD_AND_DIAGNOSTIC_SUCCESSOR",
+  "source": "17f7f331261f2dadfe740318d571df57f0ee6f59",
+  "receipt": {
+    "file": "Pasted markdown(20261203-134356).md",
+    "sha256": "b7be653efc291cc6a0643eb202d7e619e76ab8d8c423a0043ed807826fab41e6",
+    "canonicalJsonSha256": "06ece209d112af5713d83522cebc2b486ba95752216613729742ec43eb45414d",
+    "checks": 99,
+    "pass": 98,
+    "fail": 1,
+    "failedCheck": "UNEXPECTED_GRANTEE_INSTALL_DENIED",
+    "nativeNode": {
+      "pass": 37,
+      "fail": 0,
+      "skipped": 0
+    },
+    "evidenceDir": "/Users/apple/Downloads/MEI_V25C_Evidence_mei-v25c-49a9b063252a",
+    "cleanup": true,
+    "dockerPreservation": true,
+    "networkVolumeImagePreservation": true,
+    "result": "HOLD"
+  },
+  "finding": "Original runner discards SQL stderr for first negative assertion; actual PostgreSQL error unknown. No inference of vulnerability or successful denial. Positive ACL install and operational runtime not reached.",
+  "successor": {
+    "file": "MEI_V25C_1_ACL_Operational_Acceptance.py",
+    "sha256": "8f3a0dc63fa57ff5284b2821ee05d83096bb643838d9691f7d42c763d893ef91",
+    "sourceUnchanged": true,
+    "priorNativeReceiptAndTapReuse": true,
+    "verbosePostgresDiagnostics": true,
+    "perCandidateProgress": true,
+    "independentRollbackCheck": true,
+    "pythonCompile": "PASS",
+    "staticIdentitySelfTest": "PASS",
+    "runtime": "PENDING"
+  },
+  "productionModified": false,
+  "release": "HOLD"
+}
