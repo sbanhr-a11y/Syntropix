@@ -1,0 +1,12 @@
+{
+  "stage": "V23_PAYMENT_CLAIM_ASSEMBLY",
+  "status": "SOURCE_COMMITTED_PYTHON_COMPILED_RUNTIME_PENDING",
+  "backend": "054ce05ac56abc95f9c78703883b9386d13d502c",
+  "frontend": "2bad2645056c5ca8822a6842aa410ad542c0050a",
+  "sqlBlob": "6820c34514c4d2ea826ce762709b4b9422c8291c",
+  "routerBlob": "8aa2199d000e9b7ce3d62ca54d91d2ad7fec2526",
+  "runner": "MEI_V23_Payment_Claim_Acceptance.py",
+  "sha256": "76ee33f59d79771a014b357119cadb5b2b2a29e6f6f2d30117ad1b93c404b8c4",
+  "scope": "Targeted reduced-schema real JWT/API tests for pending claim isolation, concurrent submission, cross-subject denial, original claim settlement linkage and synthetic operator settlement. Browser and actual bank verification not tested. Production schema defaults and restricted operator role outstanding.",
+  "productionModified": false
+}
