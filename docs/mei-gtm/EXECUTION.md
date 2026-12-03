@@ -51,3 +51,7 @@ PASS_SCOPED_V22_COMMERCIAL at backend 4b1d07ace604d28143a642b8b32c0945a6831a1d. 
 
 ## V23 payment-claim continuation
 V23 frontend checkout 78d50ec6a7eb59a0639976669f0edf577d2659ec; claim SQL e76c96d0ac0569c47dc8603e9d35bdce5397d076; submission/status API 054ce05ac56abc95f9c78703883b9386d13d502c; frontend payment submission/status 2bad2645056c5ca8822a6842aa410ad542c0050a. Targeted payment-claim executable assembled, Python compiled, runtime pending. Evidence/45-v23-payment-claim-assembly.json commit 61a8771011d5af16cd1b2056fd483151f9055ac0. No actual bank verification or dedicated operator role established; no browser acceptance, hosted or production compatibility. V20–V22 scoped acceptance frozen. Charter 15/27 accepted. Production HOLD.
+
+
+## V23 payment-claim runtime acceptance — 2026-12-03
+PASS_SCOPED_V23_PAYMENT_CLAIM at backend 054ce05ac56abc95f9c78703883b9386d13d502c. Operator receipt evidence/46-v23-payment-claim-runtime-acceptance.json commit d6c396acec44583a941fc795213e205779ffffec. Freeze V23 targeted backend acceptance alongside V20–V22; concurrent submissions, pending financial isolation, subject substitution denial, original claim linkage, verified recovery/reservation and preservation PASS. Frontend 2bad2645056c5ca8822a6842aa410ad542c0050a remains browser-untested. Next dependency: targeted V23 customer commercial browser acceptance, then authoritative bank verification/restricted operator and full-server/production compatibility. Raw evidence not independently inspected. Formal charter unchanged 15/27; production HOLD.
