@@ -55,3 +55,7 @@ V23 frontend checkout 78d50ec6a7eb59a0639976669f0edf577d2659ec; claim SQL e76c96
 
 ## V23 payment-claim runtime acceptance — 2026-12-03
 PASS_SCOPED_V23_PAYMENT_CLAIM at backend 054ce05ac56abc95f9c78703883b9386d13d502c. Operator receipt evidence/46-v23-payment-claim-runtime-acceptance.json commit d6c396acec44583a941fc795213e205779ffffec. Freeze V23 targeted backend acceptance alongside V20–V22; concurrent submissions, pending financial isolation, subject substitution denial, original claim linkage, verified recovery/reservation and preservation PASS. Frontend 2bad2645056c5ca8822a6842aa410ad542c0050a remains browser-untested. Next dependency: targeted V23 customer commercial browser acceptance, then authoritative bank verification/restricted operator and full-server/production compatibility. Raw evidence not independently inspected. Formal charter unchanged 15/27; production HOLD.
+
+
+## V23B.1 packaging correction — 2026-12-03
+Original V23B download was byte-identical to V21C; operator reran V21C successfully, not V23B. Packaging regex missed assignment whitespace. Corrected V23B.1 executable repacked and extracted-byte equality, exact runtime identity guard, Python/Node syntax and offline extractor self-test PASS. Evidence/47-v23b-package-correction.json commit 2e0cf1689c8056358d8a4a2cc98162e8f7a132f2. Actual commercial browser runtime remains HOLD pending corrected execution. V20–V23 accepted scoped evidence frozen; charter 15/27; production HOLD.
