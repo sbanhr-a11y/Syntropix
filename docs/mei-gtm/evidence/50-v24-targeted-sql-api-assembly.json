@@ -1,0 +1,31 @@
+{
+  "stage": "V24_TARGETED_SQL_API_ASSEMBLY",
+  "status": "SOURCE_COMMITTED_COMPILED_RUNTIME_PENDING",
+  "backend": "6969d8c180ca147f8c27ee0a237b054255c9dd9b",
+  "frontend": "dea9dbb38101161cc10aa0ab1b2582d47ac70b9f",
+  "commits": {
+    "productionShape": "55740f22245cb6ce8834c5fa80c46ab0745d55ee",
+    "legacyAtomic": "403fdb65932feeb65f27c7f901549c49d1c2fe37",
+    "legacyRoutes": "12d8dfd4ed2f001967b12fac6286384cc40b8912",
+    "verifierAudit": "67d488843c02bb56d4d0c0d7b7723d9078953b18",
+    "renewalSQL": "92b47df860fede671202799eba541bdc8966d24b",
+    "renewalAPI": "6969d8c180ca147f8c27ee0a237b054255c9dd9b",
+    "renewalUI": "dea9dbb38101161cc10aa0ab1b2582d47ac70b9f"
+  },
+  "runner": "MEI_V24_Targeted_SQL_API_Acceptance.py",
+  "sha256": "09df951d0270317d89c27795b3c3841229779f57e7c55d920ba349006ef7385b",
+  "validation": "Python compilation, exact SQL blob pins obtained from GitHub, changed JS syntax checks; runtime not executed",
+  "productionReadOnlyFinding": "upi_payment_requests review_token and token_expires_at required without defaults; review_token unique; approved duplicate trimmed-reference groups 0; five existing tables RLS enabled and owned by postgres with service_role privileges; no MEI tables observed.",
+  "scope": "Production-shaped UPI table, reduced other tables; isolated real auth/API; dedicated synthetic verifier direct login and legacy settlement SQL RPC, not actual legacy HTTP approval route or full server. No live bank verification or browser recovery test.",
+  "remaining": [
+    "operator runtime",
+    "actual provider and payer-to-intent verification",
+    "effective production role permissions and remaining schema/constraints",
+    "expired pending claim operational reconciliation",
+    "full-server legacy API acceptance",
+    "successor browser recovery/renewal",
+    "approved commercial/privacy/retention policies",
+    "hosted parity and release approvals"
+  ],
+  "productionModified": false
+}
