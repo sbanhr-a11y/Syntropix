@@ -1,0 +1,33 @@
+{
+  "stage": "V25C_2_ACL_AND_OPERATIONAL_ACCEPTANCE",
+  "source": "a1eb402ef7dc60fbcd2bc90d853d31119c76aa7f",
+  "receipt": {
+    "file": "Pasted markdown(20261203-140447).md",
+    "sha256": "7caa6b4dfd1d303c1cafe9e096dde09f1d92470ac7553001365d05e71416125d",
+    "result": "PASS_SCOPED_V25C_2_ACL_AND_OPERATIONAL_ACCEPTANCE",
+    "checks": 151,
+    "pass": 151,
+    "fail": 0,
+    "evidenceDir": "/Users/apple/Downloads/MEI_V25C_2_Evidence_mei-v25c2-eda0725a7baa",
+    "nativeTestsReused": 37
+  },
+  "acl": {
+    "tables": 21,
+    "functions": 47,
+    "defaultAclConfigurations": 6,
+    "unexpectedGranteeRejected": true,
+    "positiveAtomicInstall": true,
+    "atomicRollback": true,
+    "columnGrantRemoved": true,
+    "inheritedGrantDenied": true,
+    "wrongOwnerDenied": true,
+    "unexpectedObjectDenied": true,
+    "defaultAndLegacyPreserved": true
+  },
+  "operational": "Four synthetic direct-login boundaries, order attempt/rail integrity, financial-event inbox and suspension, disable-and-preserve containment, fixture lock restored and infrastructure preservation PASS",
+  "disposition": "Freeze exact scoped V25C.2 evidence. Prior V25C and V25C.1 failures retained historically, superseded by correction. Default-privilege defect RESOLVED_SCOPED_RUNTIME; actual production catalog gate open.",
+  "limitations": "No real provider, full-server JWT/HTTP, hosted parity or complete production schema rollback; no concurrent settlement race acceptance. Raw Mac evidence not independently inspected.",
+  "productionModified": false,
+  "release": "HOLD",
+  "charter": "15/27 accepted, 2 partial, 10 remaining. Next: actual Razorpay merchant/test feasibility and customer checkout integration; commercial deliverables independently; no feature expansion."
+}
