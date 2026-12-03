@@ -1,0 +1,40 @@
+{
+  "stage": "V25C_ACL_AND_OPERATIONAL_ACCEPTANCE_PACKAGE",
+  "backend": "17f7f331261f2dadfe740318d571df57f0ee6f59",
+  "baseline": "cd0bd54deb542cff50a0c8e3335873f27e86fc7f",
+  "productionCatalog": {
+    "directMemberships": [
+      "authenticator -> anon",
+      "authenticator -> authenticated",
+      "authenticator -> service_role"
+    ],
+    "membershipOptions": "inherit false, set true, admin false",
+    "defaultAclEntries": 6,
+    "owners": [
+      "postgres",
+      "supabase_admin"
+    ],
+    "triggerReturningFunctions": 5,
+    "triggerDependencies": 6,
+    "coreColumns": 43
+  },
+  "aclManifest": {
+    "tables": 21,
+    "functions": 47,
+    "commit": "412dfae1ffbc17d63e602abaf6ca1351ea8f119d",
+    "runtime": "PENDING"
+  },
+  "package": {
+    "filename": "MEI_V25C_ACL_Operational_Acceptance.py",
+    "sha256": "e14812389dbdb631a766b7af77195952983f3c19a4c7d823303d973cb74d2b47",
+    "sqlInstallPins": 23,
+    "allPins": 34,
+    "expectedNativeTests": 37,
+    "pythonCompile": "PASS",
+    "staticIdentitySelfTest": "PASS",
+    "runtime": "NOT_STARTED"
+  },
+  "scope": "Disposable network-none PG17.6, production-like default ACLs, atomic install negative test, dedicated fixture logins, synthetic provider reads and events, disable-and-preserve containment. Not full rollback, actual provider, concurrency race acceptance, full server or hosted parity.",
+  "productionModified": false,
+  "release": "HOLD"
+}
