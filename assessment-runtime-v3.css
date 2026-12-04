@@ -165,3 +165,35 @@ body.mei-report-mode #region{display:none}
 /* V21: report-mode only; enrollment belongs to the intake journey. */
 body.mei-report-mode #mei-enroll{display:none!important}
 body.mei-report-mode #mei-premium-report #mei-guide-status{scroll-margin-top:96px}
+
+
+/* MEI V5.1: append only to assessment-runtime-v3.css. Screen-only, MEI report scope. */
+@media screen {
+body.mei-report-mode {background:#000000;color:#FFFFFF}
+#mei-premium-report {--mei-canvas:#000000;--mei-ink:#FFFFFF;--mei-primary:#F7E7CE;--mei-secondary:#9DC183;--mei-accent:#50C878;--mei-anchor:#ef640f;color:var(--mei-ink);gap:20px}
+#mei-premium-report .mei-cover {background:var(--mei-canvas);color:var(--mei-ink);border:1px solid var(--mei-primary)}
+#mei-premium-report .mei-cover p,#mei-premium-report .mei-cover .kicker {color:var(--mei-primary)}
+#mei-premium-report .mei-cover .mei-insight {border-left-color:var(--mei-accent)}
+#mei-premium-report .mei-score strong {color:var(--mei-accent)}
+#mei-premium-report .panel {background:var(--mei-primary)!important;color:var(--mei-canvas)!important;border-color:var(--mei-secondary)!important}
+#mei-premium-report .panel :is(h2,h3,h4,p,strong,span,li,label) {color:var(--mei-canvas)}
+#mei-premium-report .mei-card {background:var(--mei-ink);border-color:var(--mei-secondary)}
+#mei-premium-report .mei-relative {background:var(--mei-secondary);border-left-color:var(--mei-accent)}
+#mei-premium-report progress {accent-color:var(--mei-accent)}
+#mei-premium-report .mei-nav {background:var(--mei-canvas);border-color:var(--mei-secondary)}
+#mei-premium-report .mei-nav a {color:var(--mei-primary);min-height:44px;display:inline-flex;align-items:center}
+#mei-premium-report .mei-nav a:focus-visible {outline:2px solid var(--mei-anchor);outline-offset:2px}
+#mei-premium-report .primary {background:var(--mei-primary);color:var(--mei-canvas)}
+#mei-premium-report .mei-guide-controls select {background:var(--mei-ink);color:var(--mei-canvas);border-color:var(--mei-secondary)}
+#mei-premium-report .mei-blank-line {border-color:var(--mei-canvas)}
+}
+@media screen and (max-width:650px) {
+#mei-premium-report {gap:12px}
+#mei-premium-report .panel,#mei-premium-report .mei-cover {padding:16px;border-radius:12px}
+#mei-premium-report .mei-grid,#mei-premium-report .mei-worksheet {gap:10px}
+#mei-premium-report .mei-card {padding:14px}
+#mei-premium-report .mei-phase {margin-top:18px}
+#mei-premium-report .mei-nav {gap:4px;padding:6px;position:sticky;top:74px;z-index:20;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain}
+#mei-premium-report .mei-nav a {flex:0 0 auto;white-space:nowrap;padding:8px 10px}
+#mei-premium-report section[id],#mei-premium-report #mei-guide-result {scroll-margin-top:140px}
+}
